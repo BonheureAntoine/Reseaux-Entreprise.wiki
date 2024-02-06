@@ -9,12 +9,7 @@ exit
 enable password Bolt-123  
 enable secret Bolt-1234  
 service password-encryption  
-int f0/1  
-ip add 192.168.4.6 255.255.255.252  
-no shut  
-int f0/0  
-ip add 192.168.4.2 255.255.255.252  
-no shut  
+
 
 # LW3-1
 conf t  
