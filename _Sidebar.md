@@ -5,7 +5,7 @@
 1. [Sécurisation](https://github.com/BonheureAntoine/Reseaux-Entreprise/wiki/S%C3%A9curisation)
 1. [VPN](https://github.com/BonheureAntoine/Reseaux-Entreprise/wiki/VPN)
 1. AD
-1. DNS
+1. [DNS](https://github.com/BonheureAntoine/Reseaux-Entreprise/wiki/DNS)
 1. WEB/DB
 1. DHCP
 1. Reverse Proxy
