@@ -18,9 +18,9 @@ ip add 192.168.4.2 255.255.255.252
 no shut  
 int vlan 1  
 ip nat inside  
-ip nat inside source static tcp 192.168.5.X 80 193.190.65.86 80  
-ip nat inside source static tcp 192.168.5.X 443 193.190.65.86 443  
-ip nat inside source static udp 192.168.6.X 1194 193.190.65.86 1194
+ip nat inside source static tcp 192.168.5.1 80 193.190.65.86 80  
+ip nat inside source static tcp 192.168.5.1 443 193.190.65.86 443  
+ip nat inside source static udp 192.168.4.1 1194 193.190.65.86 1194
 
 
 
