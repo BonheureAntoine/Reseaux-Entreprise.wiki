@@ -1,4 +1,4 @@
-# R0
+## R0
 ```cisco
 conf t  
 hostname R0  
@@ -42,7 +42,8 @@ network 192.168.8.0 0.0.0.3 area 0.0.0.0
 default-information originate
 ```
 
-! SW-1  
+## SW-1
+```
 conf t  
 hostname SW-1  
 line console 0  
@@ -72,6 +73,7 @@ access-list 1 permit 192.168.3.0 0.0.0.255
 access-list 1 deny any    
 line vty 0 15  
 access-class 1 in  
+```
 
 ! SW-2  
 conf t  
