@@ -29,8 +29,19 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 
 # Services implémentés
 ## AD
+- [ ] différents groupes: IT, personnel administratif, direction, secrétariat, équipe web, invités
+- [ ] sauf invité, un home directory par user
+- [ ] un dossier partagé par département
+- [ ] partage de fichier "facile" d'utilisateur à utilisateur (indépendant des groupes)
+- [ ] `direction` peut voir l'ensemble des fichiers partagé
+- [ ] je site: "Choisissez avec soin les droits que vous accordez aux membres du staff informatique."
+- [ ] un compte par membre du groupe
+- [ ] partage de doc IT avec la doc et les scripts (doc type admin?)
+- [ ] tableau récap des droits d'accès
+- [ ] script: création, suppression(soft), etc. des users
+
+## NTP
 ## DNS
-## ~~mail~~
 ## Site WEB
 ## Reverse proxy/ load balancer
 ## Firewall
