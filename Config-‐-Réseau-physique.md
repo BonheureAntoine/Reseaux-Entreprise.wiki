@@ -127,12 +127,12 @@ switchport mode trunk
 ! vers port PC-haut  
 int F0/3  
 switchport mode access   
-switchport mode access vlan 10   
+switchport access vlan 10   
 
 ! vers port PC-haut  
 int F0/4  
 switchport mode access   
-switchport mode access vlan 10  
+switchport access vlan 10  
 
 !ssh  
 ip domain-name bolt.mom  
@@ -188,13 +188,6 @@ standby version 2
 standby 30 ip 192.168.3.254  
 standby 30 priority 95  
 standby 30 preempt  
-int vlan 40  
-ip add 192.168.4.252 255.255.255.0  
-!HSRP  
-standby version 2  
-standby 40 ip 192.168.4.254  
-standby 40 priority 95  
-standby 40 preempt   
 
 int range F0/3-4  
 channel-protocol lacp  
@@ -207,7 +200,6 @@ router-id 2.2.2.2
 network 192.168.1.0 area 0  
 network 192.168.2.0 area 0  
 network 192.168.3.0 area 0  
-network 192.168.4.0 area 0  
 
 !ssh   
 ip domain-name bolt.mom  
@@ -263,13 +255,6 @@ standby version 2
 standby 30 ip 192.168.3.254  
 standby 30 priority 105  
 standby 30 preempt  
-int vlan 40  
-ip add 192.168.4.253 255.255.255.0  
-!HSRP  
-standby version 2  
-standby 40 ip 192.168.4.254  
-standby 40 priority 105  
-standby 40 preempt  
 
 int range F0/3-4  
 channel-protocol lacp  
@@ -281,8 +266,7 @@ router ospf 1
 router-id 3.3.3.3  
 network 192.168.1.0 area 0  
 network 192.168.2.0 area 0  
-network 192.168.3.0 area 0  
-network 192.168.4.0 area 0  
+network 192.168.3.0 area 0   
 
 !ssh  
 ip domain-name bolt.mom  
