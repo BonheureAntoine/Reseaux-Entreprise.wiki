@@ -39,7 +39,7 @@ no shut
 
 !ssh  
 ip domain-name bolt.mom  
-crypto Key generate Rsa modulus 1024  
+crypto Key generate Rsa
 line vty 0 15  
 login local  
 transport input ssh  
@@ -70,7 +70,7 @@ no shut
 
 !ssh  
 ip domain-name bolt.mom  
-crypto Key generate Rsa modulus 1024  
+crypto Key generate Rsa
 line vty 0 15  
 login local  
 transport input ssh    
@@ -136,7 +136,7 @@ switchport access vlan 10
 
 !ssh  
 ip domain-name bolt.mom  
-crypto Key generate Rsa modulus 1024  
+crypto Key generate Rsa
 line vty 0 15  
 login local  
 transport input ssh    
@@ -169,6 +169,7 @@ vtp mode client
 ip routing   
 int vlan 10  
 ip add 192.168.1.252 255.255.255.0  
+ip helper-address 192.168.2.1  
 !HSRP  
 standby version 2  
 standby 10 ip 192.168.1.254  
@@ -176,6 +177,7 @@ standby 10 priority 105
 standby 10 preempt  
 int vlan 20  
 ip add 192.168.2.252 255.255.255.0  
+ip helper-address 192.168.2.1  
 !HSRP  
 standby version 2  
 standby 20 ip 192.168.2.254  
@@ -183,6 +185,7 @@ standby 20 priority 105
 standby 20 preempt  
 int vlan 30  
 ip add 192.168.3.252 255.255.255.0  
+ip helper-address 192.168.2.1  
 !HSRP  
 standby version 2  
 standby 30 ip 192.168.3.254  
@@ -191,19 +194,18 @@ standby 30 preempt
 
 int range F0/3-4  
 channel-protocol lacp  
-channel-group 1 active  
-
-ip helper-address 192.168.2.1  
+channel-group 1 mode active  
+exit  
 
 router ospf 1  
 router-id 2.2.2.2  
-network 192.168.1.0 area 0  
-network 192.168.2.0 area 0  
-network 192.168.3.0 area 0  
+network 192.168.1.0 0.0.0.255 area 0  
+network 192.168.2.0 0.0.0.255 area 0  
+network 192.168.3.0 0.0.0.255 area 0  
 
 !ssh   
 ip domain-name bolt.mom  
-crypto Key generate Rsa modulus 1024  
+crypto Key generate Rsa
 line vty 0 15  
 login local  
 transport input ssh    
@@ -236,6 +238,7 @@ vtp mode client
 ip routing  
 int vlan 10  
 ip add 192.168.1.253 255.255.255.0  
+ip helper-address 192.168.2.1  
 !HSRP  
 standby version 2  
 standby 10 ip 192.168.1.254  
@@ -243,6 +246,7 @@ standby 10 priority 95
 standby 10 preempt  
 int vlan 20  
 ip add 192.168.2.253 255.255.255.0  
+ip helper-address 192.168.2.1  
 !HSRP  
 standby version 2  
 standby 20 ip 192.168.2.254  
@@ -250,6 +254,7 @@ standby 20 priority 95
 standby 20 preempt  
 int vlan 30  
 ip add 192.168.3.253 255.255.255.0  
+ip helper-address 192.168.2.1  
 !HSRP  
 standby version 2  
 standby 30 ip 192.168.3.254  
@@ -258,19 +263,18 @@ standby 30 preempt
 
 int range F0/3-4  
 channel-protocol lacp  
-channel-group 1 active  
-
-ip helper-address 192.168.2.1  
+channel-group 1 mode active  
+exit  
 
 router ospf 1  
 router-id 3.3.3.3  
-network 192.168.1.0 area 0  
-network 192.168.2.0 area 0  
-network 192.168.3.0 area 0   
+network 192.168.1.0 0.0.0.255 area 0  
+network 192.168.2.0 0.0.0.255 area 0  
+network 192.168.3.0 0.0.0.255 area 0   
 
 !ssh  
 ip domain-name bolt.mom  
-crypto Key generate Rsa modulus 1024  
+crypto Key generate Rsa
 line vty 0 15  
 login local  
 transport input ssh    
