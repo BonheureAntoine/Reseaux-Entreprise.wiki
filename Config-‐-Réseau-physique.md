@@ -39,7 +39,7 @@ no shut
 
 !ssh  
 ip domain-name bolt.mom  
-crypto Key generate Rsa
+crypto Key generate Rsa  
 line vty 0 15  
 login local  
 transport input ssh  
@@ -70,7 +70,7 @@ no shut
 
 !ssh  
 ip domain-name bolt.mom  
-crypto Key generate Rsa
+crypto Key generate Rsa  
 line vty 0 15  
 login local  
 transport input ssh    
@@ -205,7 +205,7 @@ network 192.168.3.0 0.0.0.255 area 0
 
 !ssh   
 ip domain-name bolt.mom  
-crypto Key generate Rsa
+crypto Key generate Rsa  
 line vty 0 15  
 login local  
 transport input ssh    
@@ -274,7 +274,7 @@ network 192.168.3.0 0.0.0.255 area 0
 
 !ssh  
 ip domain-name bolt.mom  
-crypto Key generate Rsa
+crypto Key generate Rsa  
 line vty 0 15  
 login local  
 transport input ssh    
