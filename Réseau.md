@@ -86,7 +86,7 @@ access-class 1 in
 </details>
 
 <details>
-<summary>SW-2 </summary> 
+<summary> SW-2 </summary> 
 
 ```
 conf t  
