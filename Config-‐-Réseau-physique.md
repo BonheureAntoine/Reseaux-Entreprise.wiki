@@ -80,7 +80,7 @@ username admin secret Bolt-123
 
 !acl  
 access-list 1 permit 192.168.3.0 0.0.0.255  
-access-list 1 deny any any  
+access-list 1 deny any  
 line vty 0 15  
 access-class 1 in   
 
@@ -146,7 +146,7 @@ username admin secret Bolt-123
 
 !acl  
 access-list 1 permit 192.168.3.0 0.0.0.255  
-access-list 1 deny any any  
+access-list 1 deny any  
 line vty 0 15  
 access-class 1 in   
 
@@ -221,7 +221,7 @@ username admin secret Bolt-123
 
 !acl  
 access-list 1 permit 192.168.3.0 0.0.0.255  
-access-list 1 deny any any  
+access-list 1 deny any  
 line vty 0 15  
 access-class 1 in   
 
@@ -296,6 +296,6 @@ username admin secret Bolt-123
 
 !acl  
 access-list 1 permit 192.168.3.0 0.0.0.255  
-access-list 1 deny any any  
+access-list 1 deny any  
 line vty 0 15  
 access-class 1 in   
