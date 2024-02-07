@@ -47,7 +47,7 @@ exit
 ip ssh version 2  
 username admin secret Bolt-123  
 
-!acl
+!acl  
 access-list 1 permit 192.168.3.0 0.0.0.255  
 access-list 1 deny any any  
 line vty 0 15  
