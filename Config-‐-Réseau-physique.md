@@ -19,7 +19,7 @@ ip nat outside
 no shut  
 int vlan 1  
 ip add 192.168.4.254 255.255.255.0  
-ip nat inside 
+ip nat inside   
 no shut  
 
 access-list 2 permit 192.168.0.0 0.0.255.255 
