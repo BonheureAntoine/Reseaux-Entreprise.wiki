@@ -131,16 +131,17 @@ udp        0      0 0.0.0.0:514             0.0.0.0:*                           
 Modifier le fichier de configuration: `nano /etc/rsyslog.conf`
 
 Il faut ajouter des lignes:
+!!!Attention!!! Ip dois être changer en fonction de l'ip du server log
 
 ```
 ##Enable sending of logs over UDP add the following line:
 
-*.* @192.168.0.101:514
+*.* @ip:514
 
 
 ##Enable sending of logs over TCP add the following line:
 
-*.* @@192.168.0.101:514
+*.* @@ip:514
 
 ##Set disk queue when rsyslog server will be down:
 
