@@ -30,6 +30,7 @@ ip nat inside source static tcp 192.168.5.1 443 193.190.65.86 443
 ip nat inside source static udp 192.168.4.1 1194 193.190.65.86 1194
 
 ip route 0.0.0.0 0.0.0.0 193.190.65.81
+ip route 192.168.6.0 255.255.255.0 192.168.4.1
 
 router ospf 1  
 router-id 1.1.1.1  
