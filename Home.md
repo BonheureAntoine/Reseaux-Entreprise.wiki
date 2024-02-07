@@ -48,10 +48,13 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 
 ## DNS
 - [ ] un DNS publique contenant les records pour: [TBD]
-- [ ] un SOA interne 
+- [ ] un SOA interne pour les machines: [TBD]
 
 ## Site WEB
-## Reverse proxy/ load balancer
+- [ ] /!\ RGPD & sécurité
+- [ ] 
+
+## Reverse proxy/load balancer
 ## Firewall
 ## Tunnel Inter site
 ## Logging centralisé
