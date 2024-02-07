@@ -1,4 +1,5 @@
 # R0
+```cisco
 conf t  
 hostname R0  
 line console 0  
@@ -39,7 +40,7 @@ passive-interface FastEthernet0/0
 network 192.168.4.0 0.0.0.255 area 0.0.0.0  
 network 192.168.8.0 0.0.0.3 area 0.0.0.0  
 default-information originate
-
+```
 
 ! SW-1  
 conf t  
