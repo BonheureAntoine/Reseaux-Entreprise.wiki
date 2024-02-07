@@ -51,6 +51,7 @@ default-information originate
 
 <details>
 <summary> SW-1 </summary>
+
 ```
 conf t  
 hostname SW-1  
@@ -86,6 +87,7 @@ access-class 1 in
 
 <details>
 <summary>SW-2 </summary> 
+
 ```
 conf t  
 hostname SW-2  
@@ -121,6 +123,7 @@ access-class 1 in
 
 <details>
 <summary> SW-3 </summary>
+
 ```
 conf t  
 hostname SW-3  
@@ -191,6 +194,7 @@ access-class 1 in
 
 <details>
 <summary> SWL3-L </summary>
+
 ```
 conf t  
 hostname SWL3-L  
@@ -264,6 +268,7 @@ access-class 1 in
 
 <details>
 <summary> SWL3-R </summary>
+
 ```
 conf t  
 hostname SWL3-R  
