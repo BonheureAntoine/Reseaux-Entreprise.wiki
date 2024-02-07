@@ -127,12 +127,12 @@ switchport mode trunk
 ! vers port PC-haut  
 int F0/3  
 switchport mode access   
-switchport mode access vlan 1  
+switchport mode access vlan 10   
 
 ! vers port PC-haut  
 int F0/4  
 switchport mode access   
-switchport mode access vlan 1  
+switchport mode access vlan 10  
 
 !ssh  
 ip domain-name bolt.mom  
