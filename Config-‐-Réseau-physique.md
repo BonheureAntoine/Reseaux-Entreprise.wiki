@@ -75,7 +75,8 @@ line vty 0 15
 access-class 1 in  
 ```
 
-! SW-2  
+## SW-2  
+```
 conf t  
 hostname SW-2  
 line console 0  
@@ -105,8 +106,10 @@ access-list 1 permit 192.168.3.0 0.0.0.255
 access-list 1 deny any  
 line vty 0 15  
 access-class 1 in   
+```
 
-! SW-3  
+## SW-3  
+```
 conf t  
 hostname SW-3  
 line console 0  
@@ -171,8 +174,10 @@ access-list 1 permit 192.168.3.0 0.0.0.255
 access-list 1 deny any  
 line vty 0 15  
 access-class 1 in   
+```
 
-! SWL3 - L  
+## SWL3 - L  
+```
 conf t  
 hostname SWL3-L  
 line console 0  
@@ -240,8 +245,10 @@ access-list 1 permit 192.168.3.0 0.0.0.255
 access-list 1 deny any  
 line vty 0 15  
 access-class 1 in   
+```
 
-! SWL3 - R  
+## SWL3 - R  
+```
 conf t  
 hostname SWL3-R  
 line console 0  
@@ -309,3 +316,4 @@ access-list 1 permit 192.168.3.0 0.0.0.255
 access-list 1 deny any  
 line vty 0 15  
 access-class 1 in   
+```
