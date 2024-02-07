@@ -10,6 +10,7 @@
 
 <details>
 <summary> Réflexions </summary>
+
 _Groupes de types:_
 *IT, personnel administratif, direction, secrétariat, équipe web:* Security
 Justification : Ces groupes nécessitent probablement des autorisations spécifiques pour accéder à certaines ressources. En les définissant comme groupes de sécurité, vous pourrez gérer de manière précise les autorisations d'accès aux dossiers partagés, aux applications, etc.
