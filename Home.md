@@ -36,7 +36,7 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 - [ ] `direction` peut voir l'ensemble des fichiers partagé
 - [ ] je site: "Choisissez avec soin les droits que vous accordez aux membres du staff informatique."
 - [ ] un compte par membre du groupe
-- [ ] partage de doc `IT` avec la doc et les scripts (doc type admin?)
+- [ ] partage de doc `IT` avec la doc et les scripts (doc = ReadMe)
 - [ ] tableau récap des droits d'accès
 - [ ] script: création, suppression(soft), etc. des users
 
