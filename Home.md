@@ -8,5 +8,5 @@
 </details>
 
 <!--[Discord](https://discord.com/invite/BtkGSvDw)-->
-[rapport de projet - overlief](https://www.overleaf.com/read/qztvxwwrdqnt#5dc24f)
+[rapport de projet - overlief](https://www.overleaf.com/read/qztvxwwrdqnt#5dc24f)  
 [rôles et time-sheet - excel](https://docs.google.com/spreadsheets/d/12o_Zmh3Z5zGPDWVo-27BGfts5HSbF5J10KzDzFZLMQM/edit?usp=sharing)
