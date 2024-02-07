@@ -26,3 +26,15 @@ Vous devez concevoir, installer, configurer, rendre accessible et protéger le r
 La société offre un portail d’accès en ligne, une liste des formateurs et des formations proposés (regroupées par thèmes). Le système propose une solution professionnelle pour un suivi de ces formations en ligne. (Remarque : le sujet principal de ce projet étant l’administration réseau et la sécurité et non les sites web, ne consacrez pas « trop » de temps à l’élaboration du site web et de son contenu).
 Les 2 entreprises (A et B), à termes, doivent être capables de communiquer l’une avec l’autre parce qu’elles appartiennent à la même multinationale. 
 Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent judicieuses. Ce sont ces initiatives qui feront la différence.
+
+# Services implémentés
+## AD
+## DNS
+## --mail--
+## Site WEB
+## Reverse proxy/ load balancer
+## Firewall
+## Tunnel Inter site
+## Logging centralisé
+## Monitoring (ressources server & réseaux)
+## tout service pertinent [stretch goal]
