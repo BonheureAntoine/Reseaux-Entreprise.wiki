@@ -47,6 +47,7 @@ network 192.168.8.0 0.0.0.3 area 0.0.0.0
 default-information originate
 ```
 </details>
+
 <details>
 <summary> SW-1 </summary>
 ```
@@ -81,6 +82,7 @@ line vty 0 15
 access-class 1 in  
 ```
 </details>
+
 <details>
 <summary>SW-2 </summary> 
 ```
@@ -115,6 +117,7 @@ line vty 0 15
 access-class 1 in   
 ```
 </details>
+
 <details>
 <summary> SW-3 </summary>
 ```
@@ -184,6 +187,7 @@ line vty 0 15
 access-class 1 in   
 ```
 </details>
+
 <details>
 <summary> SWL3-L </summary>
 ```
@@ -256,6 +260,7 @@ line vty 0 15
 access-class 1 in   
 ```
 </details>
+
 <details>
 <summary> SWL3-R </summary>
 ```
