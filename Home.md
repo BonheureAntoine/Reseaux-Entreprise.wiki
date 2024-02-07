@@ -29,7 +29,7 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 
 # Services implémentés
 ## AD
-- [ ] différents groupes: IT, personnel administratif, direction, secrétariat, équipe web, invités
+- [ ] différents groupes: `IT`, `personnel administratif`, `direction`, `secrétariat`, `équipe web`, `invités`
 - [ ] sauf invité, un home directory par user
 - [ ] un dossier partagé par département
 - [ ] partage de fichier "facile" d'utilisateur à utilisateur (indépendant des groupes)
