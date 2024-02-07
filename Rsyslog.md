@@ -6,7 +6,7 @@ Installation des dépendences Rsyslog:
 
 Vérifier avec:
 
-`rsyslog -v`
+`rsyslogd -v`
 
 Vous obtenez:
 (Si il y a des différences ce n'est pas grave)
