@@ -1,5 +1,10 @@
-## R0
-```cisco
+# shéma d'infra
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/93054207/c7a331fc-01ac-4a39-8577-2f9309ceba82)
+
+# Configs cisco (matériel physique)
+<details>
+<summary> R0 </summary>
+```
 conf t  
 hostname R0  
 line console 0  
@@ -41,8 +46,9 @@ network 192.168.4.0 0.0.0.255 area 0.0.0.0
 network 192.168.8.0 0.0.0.3 area 0.0.0.0  
 default-information originate
 ```
-
-## SW-1
+</details>
+<details>
+<summary> SW-1 </summary>
 ```
 conf t  
 hostname SW-1  
@@ -74,8 +80,9 @@ access-list 1 deny any
 line vty 0 15  
 access-class 1 in  
 ```
-
-## SW-2  
+</details>
+<details>
+<summary>SW-2 </summary> 
 ```
 conf t  
 hostname SW-2  
@@ -107,8 +114,9 @@ access-list 1 deny any
 line vty 0 15  
 access-class 1 in   
 ```
-
-## SW-3  
+</details>
+<details>
+<summary> SW-3 </summary>
 ```
 conf t  
 hostname SW-3  
@@ -175,8 +183,9 @@ access-list 1 deny any
 line vty 0 15  
 access-class 1 in   
 ```
-
-## SWL3 - L  
+</details>
+<details>
+<summary> SWL3-L </summary>
 ```
 conf t  
 hostname SWL3-L  
@@ -246,8 +255,9 @@ access-list 1 deny any
 line vty 0 15  
 access-class 1 in   
 ```
-
-## SWL3 - R  
+</details>
+<details>
+<summary> SWL3-R </summary>
 ```
 conf t  
 hostname SWL3-R  
@@ -317,3 +327,4 @@ access-list 1 deny any
 line vty 0 15  
 access-class 1 in   
 ```
+</details>
