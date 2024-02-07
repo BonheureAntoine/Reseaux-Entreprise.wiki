@@ -1,21 +1,27 @@
-**La société souhaite implémenter un service d’annuaire LDAP/Active Directory avec des rôles de DNS.**
+## Détails des groupes
+| Nom | scope | type |
+| --- | --- | --- |
+| IT | global | security |
+| personnel administratif | global | security |
+| direction | global | security |
+| secrétariat | global | security | 
+| équipe web | global | security |
+| invités | universal | distribution |
 
-## A implémenter : 
+<details>
+<summary> Réflexions </summary>
+__Groupes de types:__
+*IT, personnel administratif, direction, secrétariat, équipe web:* Security
+Justification : Ces groupes nécessitent probablement des autorisations spécifiques pour accéder à certaines ressources. En les définissant comme groupes de sécurité, vous pourrez gérer de manière précise les autorisations d'accès aux dossiers partagés, aux applications, etc.
 
-Mettre en place des droits différenciés pour les différents départements (IT, personnel administratif, direction, secrétariat, équipe web, invités, etc.).
+*Invités:* Distribution
+Justification : Les groupes de distribution sont généralement utilisés pour la gestion des listes de diffusion ou d'envoi de messages électroniques. Si le groupe "Invités" est destiné à des fins de communication et n'a pas besoin de droits d'accès particuliers, le type de groupe Distribution serait plus approprié.
 
-* Assurer la création d'un home directory pour chaque utilisateur, à l'exception des invités.  
-* Allouer un dossier partagé réservé à chaque département.  
-* Permettre aux utilisateurs de partager facilement des fichiers entre eux, indépendamment de leur département.  
-* Faciliter l'accès global de la direction à l'ensemble des dossiers partagés.  
-* Accorder attentivement les droits aux membres du personnel informatique.  
-* Créer un compte dédié pour chaque membre du groupe, utilisé pour la connexion.  
-* Établir un partage de documentation pour le service informatique afin de regrouper tous les documents.  
-* Prévoir une documentation destinée à la direction, détaillant les droits d'accès accordés à chaque membre du personnel.  
-* Organiser de manière cohérente les machines inscrites dans l'AD.  
+__Scopes de groupe:__
+*IT, personnel administratif, direction, secrétariat, équipe web:* Global
+Justification: Ces groupes semblent spécifiques à un domaine et seront probablement utilisés pour regrouper des utilisateurs du même domaine. En les définissant comme groupes globaux, vous pouvez les utiliser dans d'autres domaines du même espace de noms AD si nécessaire.
 
-Ces points fourniront une base solide pour la configuration de l'Active Directory, et peuvent servir de référence lors de l'implémentation de la solution.
+*Invités:* Universall
+Justification : Si le groupe "Invités" doit être utilisé dans différents domaines de la forêt, le scope universel permet une gestion centralisée dans des environnements complexes avec plusieurs domaines.
 
-***
-
-## Groupe active directory et leurs spécificités
+</details>
