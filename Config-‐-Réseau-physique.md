@@ -9,20 +9,36 @@ exit
 enable password Bolt-123  
 enable secret Bolt-1234  
 service password-encryption  
+int f0/0  
+ip address 193.190.8.1 255.255.255.252
+no shut  
 int f0/1  
-ip add 192.190.65.86 255.255.255.248  
+ip add 193.190.65.86 255.255.255.248  
+no shut  
 ip nat outside  
 no shut  
 int vlan 1  
-ip add 192.168.4.2 255.255.255.252  
+ip add 192.168.4.254 255.255.255.0  
+ip nat inside 
 no shut  
 
-access-list 2 permit 192.168.0.0 0.0.255.255
+access-list 2 permit 192.168.0.0 0.0.255.255 
 
 ip nat inside source list 2 interface FastEthernet0/1 overload  
 ip nat inside source static tcp 192.168.5.1 80 193.190.65.86 80  
 ip nat inside source static tcp 192.168.5.1 443 193.190.65.86 443  
 ip nat inside source static udp 192.168.4.1 1194 193.190.65.86 1194
+
+ip route 0.0.0.0 0.0.0.0 193.190.65.81
+
+router ospf 1  
+router-id 1.1.1.1  
+log-adjacency-changes  
+passive-interface FastEthernet0/0  
+network 192.168.4.0 0.0.0.255 area 0.0.0.0  
+network 192.168.8.0 0.0.0.3 area 0.0.0.0  
+default-information originate
+
 
 ! SW-1  
 conf t  
@@ -201,9 +217,9 @@ exit
 
 router ospf 1  
 router-id 2.2.2.2  
-network 192.168.1.0 0.0.0.255 area 0  
-network 192.168.2.0 0.0.0.255 area 0  
-network 192.168.3.0 0.0.0.255 area 0  
+network 192.168.1.0 0.0.0.255 area 0.0.0.0  
+network 192.168.2.0 0.0.0.255 area 0.0.0.0  
+network 192.168.3.0 0.0.0.255 area 0.0.0.0  
 
 !ssh   
 ip domain-name bolt.mom  
@@ -270,9 +286,9 @@ exit
 
 router ospf 1  
 router-id 3.3.3.3  
-network 192.168.1.0 0.0.0.255 area 0  
-network 192.168.2.0 0.0.0.255 area 0  
-network 192.168.3.0 0.0.0.255 area 0   
+network 192.168.1.0 0.0.0.255 area 0.0.0.0  
+network 192.168.2.0 0.0.0.255 area 0.0.0.0  
+network 192.168.3.0 0.0.0.255 area 0.0.0.0   
 
 !ssh  
 ip domain-name bolt.mom  
