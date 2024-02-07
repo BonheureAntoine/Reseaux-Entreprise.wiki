@@ -1,6 +1,6 @@
 **La société souhaite implémenter un service d’annuaire LDAP/Active Directory avec des rôles de DNS.**
 
-### A implémenter : 
+## A implémenter : 
 
 Mettre en place des droits différenciés pour les différents départements (IT, personnel administratif, direction, secrétariat, équipe web, invités, etc.).
 
@@ -16,3 +16,6 @@ Mettre en place des droits différenciés pour les différents départements (IT
 
 Ces points fourniront une base solide pour la configuration de l'Active Directory, et peuvent servir de référence lors de l'implémentation de la solution.
 
+***
+
+## Groupe active directory et leurs spécificités
