@@ -7,8 +7,9 @@
 Configuration de Nginx :
 Une fois Nginx installé, vous devez configurer les fichiers de configuration pour définir les règles de redirection. Voici un exemple de configuration pour votre cas :
 
-    Créez un fichier de configuration pour votre site dans le répertoire /etc/nginx/sites-available/ (vous pouvez nommer le fichier comme vous le souhaitez, par exemple my-site).
-    Ouvrez ce fichier dans un éditeur de texte et ajoutez la configuration suivante :
+Créez un fichier de configuration pour votre site dans le répertoire /etc/nginx/sites-available/ (vous pouvez nommer le fichier comme vous le souhaitez, par exemple my-site).
+Ouvrez ce fichier dans un éditeur de texte et ajoutez la configuration suivante :
+```
 upstream nextjs_servers {
     server localhost:3000;  # Remplacez localhost:3000 par les adresses et ports de vos instances Next.js
     server localhost:3001;
@@ -28,7 +29,7 @@ server {
         proxy_cache_bypass $http_upgrade;
     }
 }
-
+```
 Assurez-vous de remplacer les adresses et les ports (localhost:3000, localhost:3001, etc.) par les adresses et ports réels de vos instances Next.js.
 
 Activer le site :
