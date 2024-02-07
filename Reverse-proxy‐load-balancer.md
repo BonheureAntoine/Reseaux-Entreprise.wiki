@@ -5,12 +5,12 @@
 
 
 Configuration de Nginx :
-Une fois Nginx installé, vous devez configurer les fichiers de configuration pour définir les règles de redirection. Voici un exemple de configuration pour votre cas :
 
-Créez un fichier de configuration pour votre site dans le répertoire /etc/nginx/sites-available/ (vous pouvez nommer le fichier comme vous le souhaitez, par exemple my-site).
-Ouvrez ce fichier dans un éditeur de texte et ajoutez la configuration suivante :
+Dans le dossier /etc/nginx/sites-enabled/, on a ajouté un fichier "load-balancer.conf" avec ceci:
+
+
 ```
-upstream nextjs_servers {
+upstream bolt {
     server localhost:3000;  # Remplacez localhost:3000 par les adresses et ports de vos instances Next.js
     server localhost:3001;
     server localhost:3002;
@@ -21,7 +21,7 @@ server {
     listen 80;
 
     location / {
-        proxy_pass http://nextjs_servers;
+        proxy_pass http://bolt;
         proxy_http_version 1.1;
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection 'upgrade';
@@ -30,13 +30,11 @@ server {
     }
 }
 ```
-Assurez-vous de remplacer les adresses et les ports (localhost:3000, localhost:3001, etc.) par les adresses et ports réels de vos instances Next.js.
+L'upstream "bolt" contiens l'ensemble des adresses contenant le site, sur lesquelles la charge sera répartie.
 
-Activer le site :
-cp sites-available to sites-enabled
+"proxy_pass" indique que le proxy redirige vers les adresses de l'upstream bolt.
 
-Redémarrage de Nginx :
-Après avoir configuré Nginx, redémarrez le service pour appliquer les modifications en utilisant la commande suivante :
-sudo systemctl restart nginx
+"upstream" permet le load-balancing
+"proxy_pass" permet de reverse_proxy
 
-Maintenant, Nginx agira comme un reverse proxy et redirigera le trafic entrant vers vos instances Next.js. Vous pouvez tester en accédant à l'adresse IP de votre machine à partir d'un navigateur.
+Il ne faut pas oublier de redemarrer le service nginx lors de chaque modification : "systemctl restart nginx"
