@@ -1,10 +1,5 @@
-# Configuration du reverse proxy
 
-
-# Configuration du load balancer
-
-
-Configuration de Nginx :
+# Configuration d'une machine Nginx en tant que Reverse proxy‐load balancer:
 
 Dans le dossier /etc/nginx/sites-enabled/, on a ajouté un fichier "load-balancer.conf" avec ceci:
 
