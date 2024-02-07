@@ -10,3 +10,19 @@
 <!--[Discord](https://discord.com/invite/BtkGSvDw)-->
 [rapport de projet - overlief](https://www.overleaf.com/read/qztvxwwrdqnt#5dc24f)  
 [rôles et time-sheet - excel](https://docs.google.com/spreadsheets/d/12o_Zmh3Z5zGPDWVo-27BGfts5HSbF5J10KzDzFZLMQM/edit?usp=sharing)
+
+# Introduction
+## L’objet du projet
+Vous êtes pour la plupart sur le point de partir en stage. Avant ce départ, nous vous proposons de réaliser un projet d’administration et de sécurisation réseau d’une semaine. Dans le cadre de ce projet, vous mettrez en pratique toute une série de notions qu’il n’était pas possible de travailler lors de séances d’exercices plus courtes.
+A la fin de la semaine, nous espérons que vous serez fiers de votre travail. 
+## L’encadrement
+Ce projet est principalement encadré par M. Schalkwijk et Madame Vroman. 
+Pour info, M. Batugowski et M. Verhelst participeront également à son évaluation et peuvent être des personnes ressources.
+Les groupes
+Les étudiants seront répartis en 2 sociétés (société A et société B). Chaque société se choisit un nom et un logo. Une idée (non obligatoire), le groupe A choisit un nom qui commence par A, le groupe B un nom qui commence par B. Un tirage au sort sera effectué pour la répartition dans les locaux.
+## Le sujet
+Vous formez l’équipe d’administrateurs réseaux et systèmes d’une société qui propose des formations en ligne.
+Vous devez concevoir, installer, configurer, rendre accessible et protéger le réseau de votre entreprise en vous basant sur l’énoncé qui suit. 
+La société offre un portail d’accès en ligne, une liste des formateurs et des formations proposés (regroupées par thèmes). Le système propose une solution professionnelle pour un suivi de ces formations en ligne. (Remarque : le sujet principal de ce projet étant l’administration réseau et la sécurité et non les sites web, ne consacrez pas « trop » de temps à l’élaboration du site web et de son contenu).
+Les 2 entreprises (A et B), à termes, doivent être capables de communiquer l’une avec l’autre parce qu’elles appartiennent à la même multinationale. 
+Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent judicieuses. Ce sont ces initiatives qui feront la différence.
