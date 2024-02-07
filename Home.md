@@ -30,7 +30,7 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 # Services implémentés
 ## AD
 ## DNS
-## --mail--
+## ~~mail~~
 ## Site WEB
 ## Reverse proxy/ load balancer
 ## Firewall
