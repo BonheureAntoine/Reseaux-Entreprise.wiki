@@ -11,6 +11,9 @@
 [rapport de projet - overlief](https://www.overleaf.com/read/qztvxwwrdqnt#5dc24f)  
 [rôles et time-sheet - excel](https://docs.google.com/spreadsheets/d/12o_Zmh3Z5zGPDWVo-27BGfts5HSbF5J10KzDzFZLMQM/edit?usp=sharing)
 
+Nome de domaine: `bolt.mom`
+IP publique: `193.190.65.86`
+
 # Introduction
 ## L’objet du projet
 Vous êtes pour la plupart sur le point de partir en stage. Avant ce départ, nous vous proposons de réaliser un projet d’administration et de sécurisation réseau d’une semaine. Dans le cadre de ce projet, vous mettrez en pratique toute une série de notions qu’il n’était pas possible de travailler lors de séances d’exercices plus courtes.
@@ -41,7 +44,12 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 - [ ] script: création, suppression(soft), etc. des users
 
 ## NTP
+- [ ] un serveur NTP utilisé par toutes les machines
+
 ## DNS
+- [ ] un DNS publique contenant les records pour: [TBD]
+- [ ] un SOA interne 
+
 ## Site WEB
 ## Reverse proxy/ load balancer
 ## Firewall
