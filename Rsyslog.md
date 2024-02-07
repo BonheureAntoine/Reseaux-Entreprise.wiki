@@ -131,6 +131,7 @@ udp        0      0 0.0.0.0:514             0.0.0.0:*                           
 Modifier le fichier de configuration: `nano /etc/rsyslog.conf`
 
 Il faut ajouter des lignes:
+
 !!!Attention!!! Ip dois être changer en fonction de l'ip du server log
 
 ```
