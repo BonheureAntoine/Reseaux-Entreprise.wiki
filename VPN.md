@@ -1,6 +1,6 @@
 # Configuration du VPN to site pour les clients
 
-Pour la configuration du VPN (OpenVPN), nous nous référons à ce [tutoriel](https://www.comparitech.com/blog/vpn-privacy/openvpn-server-pfsense/)
+Pour la configuration du VPN (OpenVPN), nous nous référons à ce [tutoriel](https://www.comparitech.com/blog/vpn-privacy/openvpn-server-pfsense/).
 
 <details>
 <summary> 
