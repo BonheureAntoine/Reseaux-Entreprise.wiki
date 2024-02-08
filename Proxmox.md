@@ -2,7 +2,7 @@
 
 Mise en place de 3 proxmox sur un cluster.
 
-Mise en place d'un trueNAS en Samba, il stocke les disques des VM et les ISOs
+Mise en place d'un trueNAS en NFS, il stocke les disques des VM et les ISOs
 
 # VMs implémentées
 
