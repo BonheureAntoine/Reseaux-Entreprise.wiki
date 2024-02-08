@@ -204,39 +204,13 @@ Pour la configuration du VPN Site-to-Site(IPsec), nous nous référons à ce [tu
 
 Nous allons permettre uniquement les requêtes du LAN du site A qui vont vers l'AD du site B et inversement.
 
-**Important : Pour l'instant il s'agit d'une simulation GNS3**
-
-<details>
-<summary> 
-Schéma de mise en œuvre 
-</summary>
-
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/9d8750c6-bd75-40a6-a9f5-cf5ee616045f)
-
-Pour le site A : 
-*	Adresse IP publique : 192.168.122.176
-*	Réseau local : 192.168.50.0/24
-
-Pour le site B : 
-*	Adresse IP publique : 192.168.122.95
-*	Réseau local : 192.168.10.0/24
-
-NB : Les PC-test-A/B seront utilisés uniquement pour les configurations des pfSenses à distance et seront supprimés une fois qu’elles seront terminées et opérationnelles.
-Nous présenterons uniquement la configuration pour le site A, celle de B étant facilement déductible à partir de celle du site A et faites par la société B.
-</details>
-
 <details>
 <summary> 
 Configuration de la Phase 1
 </summary>
 
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/66795dec-b742-445a-923a-6841305bfc86)
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/75b6e879-d43d-414b-8b69-643933469048)
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/0277d543-04e2-4948-a663-3f2e65ea2ced)
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/a0a37a29-2e9e-47f0-aa74-425b71181565)
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/0b66b844-9264-490e-a390-6ee08212f09c)
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/178acaa1-766e-42b8-9fa5-0fac0372880a)
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/b5e8ad64-a60f-4d79-98a4-4f137126141a)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/e7d0da84-9a10-4489-b567-a3f14cfed4ba)
+
 </details>
 
 <details>
@@ -244,13 +218,10 @@ Configuration de la Phase 1
 Configuration de la Phase 2
 </summary>
 
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/b379c7a2-e9d9-4b53-ac1a-c7deff57818b)
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/f99a687e-65d4-4b6d-a611-926f11ad3478)
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/9691ee9f-4d0b-4525-ab60-18f5d8561aed)
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/9f670373-2ef7-48e7-95ee-9a760a163be9)
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/06ea096c-82a3-41b6-90ad-1e66c0dcce7f)
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/fae0db2d-c819-4e3e-bfa4-24946e2b7deb)
-
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/22e774f1-fed3-4a57-8ff2-f176ae3a17a9)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/1f749050-dc77-4b6a-927f-4635e073c8df)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/67654158-4653-4ec6-b008-fd49dbca1879)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/d70a3e07-cb4a-4b42-b1b5-18bda3beff3e)
 </details>
 
 <details>
