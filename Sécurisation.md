@@ -79,6 +79,5 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
 - ### Port 49155: 
    Ports dynamiques et/ou privés
 
-Screen à mettre : 
+## Screen à mettre : 
 
-Explications :
