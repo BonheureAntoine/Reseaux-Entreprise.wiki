@@ -155,7 +155,8 @@ vlan 50
 name VLAN-DMZ  
 vlan 60  
 name VLAN-VPN  
-
+vlan 110
+name LAN-bridge
 
 int vlan 30  
 ip add 192.168.3.3 255.255.255.0  
@@ -215,30 +216,38 @@ vtp password Bolt-123
 vtp mode client  
 
 ip routing   
-int vlan 10  
-ip add 192.168.1.252 255.255.255.0  
-ip helper-address 192.168.2.1  
-!HSRP  
-standby version 2  
-standby 10 ip 192.168.1.254  
-standby 10 priority 105  
-standby 10 preempt  
-int vlan 20  
-ip add 192.168.2.252 255.255.255.0  
-ip helper-address 192.168.2.1  
-!HSRP  
-standby version 2  
-standby 20 ip 192.168.2.254  
-standby 20 priority 105  
-standby 20 preempt  
-int vlan 30  
-ip add 192.168.3.252 255.255.255.0  
-ip helper-address 192.168.2.1  
-!HSRP  
-standby version 2  
-standby 30 ip 192.168.3.254  
-standby 30 priority 95  
-standby 30 preempt  
+
+interface Vlan10
+ ip address 192.168.1.252 255.255.255.0
+ ip helper-address 192.168.2.1
+ standby version 2
+ standby 10 ip 192.168.1.254
+ standby 10 preempt
+!
+interface Vlan20
+ ip address 192.168.2.252 255.255.255.0
+ ip helper-address 192.168.2.1
+ standby version 2
+ standby 20 ip 192.168.2.254
+ standby 20 preempt
+!
+interface Vlan30
+ ip address 192.168.3.252 255.255.255.0
+ ip helper-address 192.168.2.1
+ standby version 2
+ standby 30 ip 192.168.3.254
+ standby 30 priority 95
+ standby 30 preempt
+!
+interface Vlan110
+ ip address 192.168.11.2 255.255.255.0
+ ip helper-address 192.168.2.1
+ standby version 2
+ standby 110 ip 192.168.11.1
+ standby 110 priority 95
+ standby 110 preempt
+
+
 
 int range F0/3-4  
 channel-protocol lacp  
@@ -289,30 +298,36 @@ vtp password Bolt-123
 vtp mode client  
 
 ip routing  
-int vlan 10  
-ip add 192.168.1.253 255.255.255.0  
-ip helper-address 192.168.2.1  
-!HSRP  
-standby version 2  
-standby 10 ip 192.168.1.254  
-standby 10 priority 95  
-standby 10 preempt  
-int vlan 20  
-ip add 192.168.2.253 255.255.255.0  
-ip helper-address 192.168.2.1  
-!HSRP  
-standby version 2  
-standby 20 ip 192.168.2.254  
-standby 20 priority 95  
-standby 20 preempt  
-int vlan 30  
-ip add 192.168.3.253 255.255.255.0  
-ip helper-address 192.168.2.1  
-!HSRP  
-standby version 2  
-standby 30 ip 192.168.3.254  
-standby 30 priority 105  
-standby 30 preempt  
+interface Vlan10
+ ip address 192.168.1.253 255.255.255.0
+ ip helper-address 192.168.2.1
+ standby version 2
+ standby 10 ip 192.168.1.254
+ standby 10 priority 95
+ standby 10 preempt
+!
+interface Vlan20
+ ip address 192.168.2.253 255.255.255.0
+ ip helper-address 192.168.2.1
+ standby version 2
+ standby 20 ip 192.168.2.254
+ standby 20 priority 95
+ standby 20 preempt
+!
+interface Vlan30
+ ip address 192.168.3.253 255.255.255.0
+ ip helper-address 192.168.2.1
+ standby version 2
+ standby 30 ip 192.168.3.254
+ standby 30 preempt
+!
+interface Vlan110
+ ip address 192.168.11.3 255.255.255.0
+ ip helper-address 192.168.2.1
+ standby version 2
+ standby 110 ip 192.168.11.1
+ standby 110 preempt
+
 
 int range F0/3-4  
 channel-protocol lacp  
