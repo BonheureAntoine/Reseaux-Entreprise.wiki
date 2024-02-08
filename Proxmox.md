@@ -13,3 +13,21 @@ Mise en place d'un trueNAS en NFS, il stocke les disques des VM et les ISOs
 1 VM Linux pour le Docker avec le Web et la DB
 
 1 VM Linux pour un serveur Nginx pour le reverse proxy
+
+## Mise en place d'un ubuntu basique
+
+On peut modifier l'adresse IP dans /etc/netplan/
+
+```
+network:
+    ethernets:
+        enp0s3:
+            dhcp4: false
+            addresses: [X.X.X.X/YY]
+            gateway4: X.X.X.X
+            nameservers:
+              addresses: [8.8.8.8,...]
+    version: 2
+```
+
+Une fois accès à internet, il faut lancer `apt update` puis `apt upgrade`
