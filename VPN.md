@@ -11,7 +11,7 @@ Création du CA (Autorité de Certification) avec les paramètres suivant :
 * Algorithme : SHA512
 * Durée de validité : 365 jours
 
-Et en utilisant le port 1194
+Avec le port 1194
 </summary>
 
 IMAGE (dans System/Certificat/Authorities)
