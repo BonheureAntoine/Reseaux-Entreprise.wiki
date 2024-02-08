@@ -44,11 +44,27 @@ Explications :
 
 ### Zone VLAN-DMZ
 
-Voici les règles mises pour la zone WAN
+<details>
 
-Screen à mettre : 
+<summary> voir les détails </summary>
+
+Voici les règles mises pour la zone WAN : 
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/8f9a2ad9-5249-455a-a878-1f13d5359186)
 
 Explications : 
+
+- BLOCK ANY : Blocage par défaut des paquets IPV4 
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/2b99cea9-982b-47bd-a0b0-d5f71369cb0b)
+
+- DB et Syslog : Autorisation du web et ngninx vers la db (port 5432) et le monitoring (port 514 pour Syslog) 
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/965dba93-9edd-4d06-9323-9173ad518c4e)
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/92f2cdd9-48ad-43a1-b554-3ef1b2111173)
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/53c91f89-ce69-4a21-b82e-d2c5426cc5af)
 
 ### Zone VLAN-LAN & VLAN_IT
 
