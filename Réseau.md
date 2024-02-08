@@ -16,9 +16,8 @@ exit
 enable password Bolt-123  
 enable secret Bolt-1234  
 service password-encryption  
-int f0/0  
-ip address 193.190.8.1 255.255.255.252  
-no shut  
+int f0/0    
+shut  
 int f0/1  
 ip add 193.190.65.86 255.255.255.248  
 no shut  
@@ -43,8 +42,7 @@ router ospf 1
 router-id 1.1.1.1  
 log-adjacency-changes  
 passive-interface FastEthernet0/0  
-network 192.168.4.0 0.0.0.255 area 0.0.0.0  
-network 192.168.8.0 0.0.0.3 area 0.0.0.0  
+network 192.168.4.0 0.0.0.255 area 0.0.0.0   
 default-information originate
 ```
 </details>
