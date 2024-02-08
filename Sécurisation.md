@@ -65,13 +65,18 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
 > - 3) Rendre les journaux du système et d'audit peu fiables car le temps est modifiable.
 
 
-- ### Port 135: 
+- ### <details><summary> **Port 135:** </summary> ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/a8db5042-b46c-4b87-8d0c-fa7eeab01d06)
+</details>
+
    Le port 135 d'appel de procédure à distance (RPC) est utilisé dans les applications client/serveur (peut-être sur une seule machine) telles que les clients Exchange
 
-- ### Port 137-139: 
+- ### <details><summary> **Port 137-139:** </summary> ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/78d99bc0-1e2a-4fd1-bdbd-7ca7721b3271)
+</details>
    Port 137, 138, 139 NetBIOS
 
-- ### Port 445: 
+- ### <details><summary> **Port 445:** </summary> ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/8efa9b8a-ba80-44ce-94c0-101489e5f30d)
+</details>
+
    Le port TCP 445 est utilisé pour l'accès direct au réseau MS TCP/IP sans avoir besoin d'une couche NetBIOS. Le protocole SMB (Server Message Block) est utilisé pour le partage de fichiers sous Windows NT/2K/XP et versions ultérieures
 
 - ### Port 389: 
