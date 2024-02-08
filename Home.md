@@ -60,7 +60,10 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 
 ## Site WEB
 - [ ] /!\ RGPD & sécurité
-- [ ] 
+- [ ]
+
+## DB
+- [ ] Une DB liée au site web
 
 ## Reverse proxy/load balancer
 - [ ] Un reverse proxy qui redirige vers le site web
