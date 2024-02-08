@@ -89,13 +89,19 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
 
    LDAPS - Protocole d'accès à l'annuaire léger sur TLS/SSL.
 
-- ### Port 88: 
+- ### <details><summary> **Port 88:** </summary>![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/33fac907-0caf-42cd-9aee-17e46bafde9e)
+</details>
+
    KDC (Kerberos key distribution center) server.
 
-- ### Port 464: 
+- ### <details><summary> **Port 464:** </summary> ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/bde4b93d-2e72-481d-ae9f-475aa1224038)
+</details>
+
    Kerberos (v5)
 
-- ### Port 49155: 
+- ### <details><summary> **Port 464:** </summary>![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/09b8d0da-94c9-40eb-ad2a-c73c370fad8f)
+</details>
+
    Ports dynamiques et/ou privés
 
 ## Screen à mettre : 
