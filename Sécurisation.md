@@ -32,9 +32,8 @@ Explications :
 
 Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. Voici la liste des ports ouverts avec son explication.
 
-- ## PORT 53:
-DNS
-- PORT 80: HTTP
+- ### PORT 53: DNS
+- ### PORT 80: HTTP
 - PORT 443: HTTPS
 - PORT 67-68: 
    - port 67: Bootstrap protocol server. Utilisé par les serveurs DHCP pour communiquer les informations d'adressage aux clients DHCP distants [ RFC 951 ] 
