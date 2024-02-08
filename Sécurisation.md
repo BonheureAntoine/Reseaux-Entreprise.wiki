@@ -37,8 +37,7 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
 
    DNS
 
-- ### <details><summary> **Port 80:** </summary> 
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/6df1516f-2c05-409f-a9c3-76914206a306)
+- ### <details><summary> **Port 80:** </summary> ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/6df1516f-2c05-409f-a9c3-76914206a306)
 </details>
 
    HTTP
