@@ -54,8 +54,11 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
       - Le site web
 - [ ] un SOA interne (dans l'AD) pour les machines:
       - Proxy web
+
       - AD
+
       - DB
+
       - Monitoring
 
 ## Site WEB
