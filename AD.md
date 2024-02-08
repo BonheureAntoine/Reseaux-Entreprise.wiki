@@ -30,4 +30,4 @@ Justification : Si le groupe "Invités" doit être utilisé dans différents dom
 ## Sevice NTP
 
 Modification de la Default Domain Policy  
-Enable le Windows NTP Clien, Windows NTP Server et Configuge Windows NTP Client  
+Enable le "Windows NTP Client", "Windows NTP Server" et "Configure Windows NTP Client" 
