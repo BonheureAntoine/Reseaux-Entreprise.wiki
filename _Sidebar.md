@@ -9,4 +9,5 @@
 1. [WEB/DB](https://github.com/BonheureAntoine/Reseaux-Entreprise/wiki/WEB%E2%80%90DB)
 1. [DHCP](https://github.com/BonheureAntoine/Reseaux-Entreprise/wiki/DHCP)
 1. [Reverse Proxy](https://github.com/BonheureAntoine/Reseaux-Entreprise/wiki/Reverse-proxy%E2%80%90load-balancer)
+1. [SysLog](https://github.com/BonheureAntoine/Reseaux-Entreprise/wiki/Rsyslog)
 1. [Monitoring](https://github.com/BonheureAntoine/Reseaux-Entreprise/wiki/Monitoring)
