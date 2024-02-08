@@ -218,9 +218,9 @@ Configuration de la Phase 1
 Configuration de la Phase 2
 </summary>
 
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/22e774f1-fed3-4a57-8ff2-f176ae3a17a9)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/2100bb7b-6860-4f62-95f5-e6183bef00e7)
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/1f749050-dc77-4b6a-927f-4635e073c8df)
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/67654158-4653-4ec6-b008-fd49dbca1879)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/75ed17a2-98b7-49da-9ed0-4fb91d59cbf3)
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/d70a3e07-cb4a-4b42-b1b5-18bda3beff3e)
 </details>
 
