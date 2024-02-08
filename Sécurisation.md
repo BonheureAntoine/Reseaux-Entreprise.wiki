@@ -80,7 +80,7 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
    Le port TCP 445 est utilisé pour l'accès direct au réseau MS TCP/IP sans avoir besoin d'une couche NetBIOS. Le protocole SMB (Server Message Block) est utilisé pour le partage de fichiers sous Windows NT/2K/XP et versions ultérieures
 
 - ### <details><summary> **Port 389:** </summary> ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/aa548c46-f423-4d91-8453-3a3420d6264b)
-<details>
+</details>
 
    LDAP (Lightweight Directory Access Protocol) - un protocole Internet, utilisé par mon MS Active Directory, ainsi que certains programmes de messagerie pour rechercher des informations de contact sur un serveur.
 
