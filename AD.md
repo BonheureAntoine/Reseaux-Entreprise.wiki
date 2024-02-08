@@ -26,3 +26,8 @@ Justification: Ces groupes semblent spécifiques à un domaine et seront probabl
 Justification : Si le groupe "Invités" doit être utilisé dans différents domaines de la forêt, le scope universel permet une gestion centralisée dans des environnements complexes avec plusieurs domaines.
 
 </details>
+
+#Sevice NTP
+
+Modification de la Default Domain Policy  
+Enable le Windows NTP Clien, Windows NTP Server et Configuge Windows NTP Client  
