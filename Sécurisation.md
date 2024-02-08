@@ -68,14 +68,16 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
    LDAP (Lightweight Directory Access Protocol) - un protocole Internet, utilisé par mon MS Active Directory, ainsi que certains programmes de messagerie pour rechercher des informations de contact sur un serveur.
 
 - ### Port 636: 
-LDAPS - Protocole d'accès à l'annuaire léger sur TLS/SSL.
+   LDAPS - Protocole d'accès à l'annuaire léger sur TLS/SSL.
 
-- ### Port 88: KDC (Kerberos key distribution center) server.
+- ### Port 88: 
+   KDC (Kerberos key distribution center) server.
 
-- ### Port 464: Kerberos (v5)
+- ### Port 464: 
+   Kerberos (v5)
 
 - ### Port 49155: 
-Ports dynamiques et/ou privés
+   Ports dynamiques et/ou privés
 
 Screen à mettre : 
 
