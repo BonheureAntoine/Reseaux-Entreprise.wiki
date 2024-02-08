@@ -50,7 +50,7 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 - [ ] un serveur NTP utilisé par toutes les machines
 
 ## DNS
-- [ ] un DNS publique (sur le pfsense) contenant les records pour:
+- [X] un DNS publique (sur le pfsense) contenant les records pour:
 * Le site web
 - [ ] un SOA interne (dans l'AD) pour les machines:
 * Proxy web
@@ -64,7 +64,7 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 - [ ]
 
 ## DB
-- [ ] Une DB liée au site web
+- [X] Une DB liée au site web
 
 ## Reverse proxy/load balancer
 - [ ] Un reverse proxy qui redirige vers le site web
