@@ -33,8 +33,10 @@ Explications :
 Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. Voici la liste des ports ouverts avec son explication.
 
 - ### <details><summary> **Port 53:** </summary> ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/4dbb768f-9be1-4ad5-8ff6-f122db435a3b)
-</details> 
+</details>
+
    DNS
+
 - ### Port 80: 
    HTTP
 - ### Port 443: 
