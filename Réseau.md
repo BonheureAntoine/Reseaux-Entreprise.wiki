@@ -35,6 +35,7 @@ no shut
 access-list 2 permit 192.168.0.0 0.0.255.255 
 
 ip nat inside source list 2 interface FastEthernet0/1 overload  
+ip nat inside source static udp 192.168.4.1 53 193.190.65.86 53 
 ip nat inside source static tcp 192.168.5.1 80 193.190.65.86 80  
 ip nat inside source static tcp 192.168.5.1 443 193.190.65.86 443  
 ip nat inside source static udp 192.168.4.1 1194 193.190.65.86 1194
