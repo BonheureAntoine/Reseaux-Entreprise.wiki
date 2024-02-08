@@ -14,11 +14,11 @@ Création du CA (Autorité de Certification) avec les paramètres suivant :
 Avec le port 1194
 </summary>
 
-IMAGE (dans System/Certificat/Authorities)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114412816/8d879b52-d59d-49a7-a243-fe2b647b6937)
 
 Donc grâce au CA créer précédemment, on peut créer un certificat pour le serveur et le client qui sont signés par le CA.
 
-IMAGE (dans System/Certificat/Certificats)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114412816/561e6667-5cb5-4e07-bac2-3395940e3e7a)
 </details>
 
 <details>
@@ -26,15 +26,15 @@ IMAGE (dans System/Certificat/Certificats)
 Création du serveur qui utilise le certificat du serveur
 </summary>
 
-IMAGE (dans VPN/OpenVPN/Servers)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114412816/7e890fab-924d-446a-ab10-f4924eee3ae8)
 </details>
 
 <details>
 <summary> 
-Création d'un utilisateur qui utilise le certificat du client
+Création des utilisateurs qui utilise le certificat du client
 </summary>
 
-IMAGE (dans System/Users Manager/Users)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114412816/ce3d947e-690f-4374-b1b2-93de0fd233e1)
 </details>
 
 <details>
