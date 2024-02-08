@@ -1,4 +1,5 @@
-# Install Rsyslog
+# Ubuntu server
+## Install Rsyslog
 
 Installation des dépendences Rsyslog:
 
@@ -63,7 +64,7 @@ Il faut restart le service rsyslog:
 `systemctl restart rsyslog`
 </details>
 
-# Configure Rsyslog Server
+## Configure Rsyslog Server
 
 Modifier le fichier de configuration: `nano /etc/rsyslog.conf`
 
@@ -126,7 +127,7 @@ tcp        0      0 0.0.0.0:514             0.0.0.0:*               LISTEN      
 udp        0      0 0.0.0.0:514             0.0.0.0:*                           1332/rsyslogd
 ```
 
-# Configure Rsyslog Client
+## Configure Rsyslog Client
 
 Modifier le fichier de configuration: `nano /etc/rsyslog.conf`
 
@@ -157,10 +158,43 @@ Il faut restart le service rsyslog:
 
 `systemctl restart rsyslog`
 
-# View Client Log
+## View Client Log
 
 Pour voir les logs des différents servers dans le server de monitoring. Ils sont triés par dossiers qui s'appele par le Hostname de la machine. Dans ces dossiers il y a des fichiers de logs qui 'appele par nom de programme:
 
 Montre le Hostname `ls /var/log`
 
 Montre les fichiers de logs `ls /var/log/%HOSTNAME%` 
+
+
+# Windows server
+
+## Installer le Windows RSyslog Agent 
+Le site internet: https://www.rsyslog.com/windows-agent/windows-agent-download/
+
+<details open>
+<summary>Prendre toutes les dépendances (Complète) ou le client avec l'option (Custom) </summary>
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114523210/f40bf19d-7584-4208-b3f8-1b1431dec8b6)
+</details>
+
+Aller jusqu'à la fin de l'installation
+
+## La configuration
+
+Ouvrir le programme. Dans l'arborescence aller dans `RulesSets > Default Ruleset > ForwardSyslog > Actions > Rsyslog` 
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114523210/a45666d9-5465-457f-903b-73646f3d3a64)
+
+<details open>
+<summary>Dans ce page, il faut changer le `Syslog Server` avec ip du server log et garder le port 514.</summary>
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114523210/166b3127-182f-46b1-8f3e-360c50e5f1fc)
+</details>
+
+
+<details open>
+<summary>!!! Enregistrer au deux endroits!!!</summary>
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114523210/3f9fdbf2-d0ae-4339-860a-3ff64888ad6c)
+</details>
+
