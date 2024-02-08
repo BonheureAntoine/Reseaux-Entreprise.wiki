@@ -47,7 +47,7 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 - [ ] un serveur NTP utilisé par toutes les machines
 
 ## DNS
-- [ ] un DNS publique contenant les records pour: [TBD]
+- [ ] un DNS publique contenant les records pour: Le site web
 - [ ] un SOA interne pour les machines: [TBD]
 
 ## Site WEB
