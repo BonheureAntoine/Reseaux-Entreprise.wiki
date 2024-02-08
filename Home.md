@@ -45,8 +45,8 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 
 ## AD
 
-- [ ] Différents groupes: `IT`, `personnel administratif`, `direction`, `secrétariat`, `équipe web`, `invités`
-- [ ] Sauf `invités`, un home directory par user
+- [X] Différents groupes: `IT`, `personnel administratif`, `direction`, `secrétariat`, `équipe web`, `invités`
+- [X] Sauf `invités`, un home directory par user
 - [ ] Un dossier partagé par département
 - [ ] Partage de fichier "facile" d'utilisateur à utilisateur (indépendant des groupes)
 - [ ] `Direction` peut voir l'ensemble des fichiers partagé
@@ -54,7 +54,7 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 - [ ] Un compte par membre du groupe
 - [ ] Partage de doc `IT` avec la doc et les scripts (doc = ReadMe)
 - [ ] Tableau récap des droits d'accès
-- [ ] Script: création, suppression(soft), etc. des users
+- [X] Script: création, suppression(soft), etc. des users
 
 ## DHCP
 
