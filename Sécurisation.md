@@ -44,7 +44,7 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
    - **Port 68:** Bootstrap protocol client. Utilisé par les machines client pour obtenir des informations d'adressage IP dynamique à partir d'un serveur DHCP.
 
 
-- ### PORT 123: 
+- ### Port 123: 
    Network Time Protocol (NTP) - utilisé pour la synchronisation temporelle [ RFC 5905 ]
 
 > [!IMPORTANT]
@@ -55,26 +55,26 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
 > - 3) Rendre les journaux du système et d'audit peu fiables car le temps est modifiable.
 
 
-- PORT 135: 
-Le port 135 d'appel de procédure à distance (RPC) est utilisé dans les applications client/serveur (peut-être sur une seule machine) telles que les clients Exchange
+- ### Port 135: 
+   Le port 135 d'appel de procédure à distance (RPC) est utilisé dans les applications client/serveur (peut-être sur une seule machine) telles que les clients Exchange
 
-- PORT 137-139: 
-Port 137, 138, 139 NetBIOS
+- ### Port 137-139: 
+   Port 137, 138, 139 NetBIOS
 
-- PORT 445: 
-Le port TCP 445 est utilisé pour l'accès direct au réseau MS TCP/IP sans avoir besoin d'une couche NetBIOS. Le protocole SMB (Server Message Block) est utilisé pour le partage de fichiers sous Windows NT/2K/XP et versions ultérieures
+- ### Port 445: 
+   Le port TCP 445 est utilisé pour l'accès direct au réseau MS TCP/IP sans avoir besoin d'une couche NetBIOS. Le protocole SMB (Server Message Block) est utilisé pour le partage de fichiers sous Windows NT/2K/XP et versions ultérieures
 
-- PORT 389: 
-LDAP (Lightweight Directory Access Protocol) - un protocole Internet, utilisé par mon MS Active Directory, ainsi que certains programmes de messagerie pour rechercher des informations de contact sur un serveur.
+- ### Port 389: 
+   LDAP (Lightweight Directory Access Protocol) - un protocole Internet, utilisé par mon MS Active Directory, ainsi que certains programmes de messagerie pour rechercher des informations de contact sur un serveur.
 
-- PORT 636: 
+- ### Port 636: 
 LDAPS - Protocole d'accès à l'annuaire léger sur TLS/SSL.
 
-- PORT 88: KDC (Kerberos key distribution center) server.
+- ### Port 88: KDC (Kerberos key distribution center) server.
 
-- PORT 464: Kerberos (v5)
+- ### Port 464: Kerberos (v5)
 
-- PORT 49155: 
+- ### Port 49155: 
 Ports dynamiques et/ou privés
 
 Screen à mettre : 
