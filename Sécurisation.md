@@ -47,7 +47,7 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
 - ### <details><summary> **Port 67-68:** </summary> ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/09b7c66d-6758-462a-b16e-e9b0b90a656b)
 </details>
 
-   **Port 67:** Bootstrap protocol server. Utilisé par les serveurs DHCP pour communiquer les informations d'adressage aux clients DHCP distants [ RFC 951 ] (https://datatracker.ietf.org/doc/html/rfc951) 
+   **Port 67:** Bootstrap protocol server. Utilisé par les serveurs DHCP pour communiquer les informations d'adressage aux clients DHCP distants [RFC 951](https://datatracker.ietf.org/doc/html/rfc951) 
 
    **Port 68:** Bootstrap protocol client. Utilisé par les machines client pour obtenir des informations d'adressage IP dynamique à partir d'un serveur DHCP.
 
