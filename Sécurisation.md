@@ -6,5 +6,4 @@
 
 ### Zone VLAN-DMZ
 
-### Zone VLAN-LAN
-### Zone VLAN-IT 
+### Zone VLAN-LAN & VLAN_IT
