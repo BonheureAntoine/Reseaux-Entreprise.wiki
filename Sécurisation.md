@@ -52,7 +52,9 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
    **Port 68:** Bootstrap protocol client. Utilisé par les machines client pour obtenir des informations d'adressage IP dynamique à partir d'un serveur DHCP.
 
 
-- ### Port 123: 
+- ### <details><summary> **Port 123:** </summary> ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/f59339b1-d1b5-4d4b-8b66-03098b96f3cf)
+</details>
+
    Network Time Protocol (NTP) - utilisé pour la synchronisation temporelle [ RFC 5905 ]
 
 > [!IMPORTANT]
