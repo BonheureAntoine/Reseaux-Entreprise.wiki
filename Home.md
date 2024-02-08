@@ -70,6 +70,9 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 - [ ] Un reverse proxy qui redirige vers le site web
 - [ ] Un load balancer qui répartit la charge sur plusieurs instances du site web
 ## Firewall
+- [ ] Routing
+- [ ] Règles de sécurité
+
 ## VPN
 - [X] Un VPN pour l'accès au proxmox pour l'équipe
 ## Tunnel Inter site
