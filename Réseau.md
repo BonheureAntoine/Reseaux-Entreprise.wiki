@@ -16,7 +16,11 @@ exit
 enable password Bolt-123  
 enable secret Bolt-1234  
 service password-encryption  
-int f0/0    
+username admin privilege 15 password Bolt-123  
+line vty 0 15   
+login local  
+exit  
+int f0/0      
 shut  
 int f0/1  
 ip add 193.190.65.86 255.255.255.248  
