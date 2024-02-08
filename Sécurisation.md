@@ -2,7 +2,7 @@
 
 Rappel du schéma : 
 
-==> Screen du schéma à mettre
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/7151fda4-e0b1-4868-97f2-694976943ced)
 
 ### Zone WAN
 
