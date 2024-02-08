@@ -39,13 +39,13 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
 - ### Port 443: 
    HTTPS
 - ### Port 67-68: 
-   - -Port 67: Bootstrap protocol server. Utilisé par les serveurs DHCP pour communiquer les informations d'adressage aux clients DHCP distants [ RFC 951 ] 
+   - **Port 67:** Bootstrap protocol server. Utilisé par les serveurs DHCP pour communiquer les informations d'adressage aux clients DHCP distants [ RFC 951 ] 
 
-   - Port 68: Bootstrap protocol client. Utilisé par les machines client pour obtenir des informations d'adressage IP dynamique à partir d'un serveur DHCP.
+   - **Port 68:** Bootstrap protocol client. Utilisé par les machines client pour obtenir des informations d'adressage IP dynamique à partir d'un serveur DHCP.
 
 
-- PORT 123: 
-Network Time Protocol (NTP) - utilisé pour la synchronisation temporelle [ RFC 5905 ]
+- ### PORT 123: 
+   Network Time Protocol (NTP) - utilisé pour la synchronisation temporelle [ RFC 5905 ]
 
 > [!IMPORTANT]
 > *Éventuels risques liés à la sécurité :*
