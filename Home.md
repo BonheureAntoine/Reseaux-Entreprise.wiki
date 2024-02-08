@@ -51,9 +51,8 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 - [ ] Partage de fichier "facile" d'utilisateur à utilisateur (indépendant des groupes)
 - [ ] `Direction` peut voir l'ensemble des fichiers partagé
 - [ ] Je site: "Choisissez avec soin les droits que vous accordez aux membres du staff informatique."
-- [ ] Un compte par membre du groupe
+- [X] Un compte par membre du groupe
 - [ ] Partage de doc `IT` avec la doc et les scripts (doc = ReadMe)
-- [ ] Tableau récap des droits d'accès
 - [X] Script: création, suppression(soft), etc. des users
 
 ## DHCP
