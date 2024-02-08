@@ -200,7 +200,9 @@ e48d6d0a22037c1bf71efae397732d08
 
 # Configuration du VPN site to site
 
-Une connexion sécurisée entre les deux sites est faite et pour cela nous avons choisi d’utiliser IPsec pour la connexion Site-to-Site et de permettre uniquement les requêtes du LAN du site A qui vont vers l'AD du site B et inversement.
+Pour la configuration du VPN Site-to-Site(IPsec), nous nous référons à ce [tutoriel](https://www.provya.net/?d=2020/02/11/08/22/01-pfsense-configurer-un-vpn-ipsec-site-a-site).
+
+Nous allons permettre uniquement les requêtes du LAN du site A qui vont vers l'AD du site B et inversement.
 
 **Important : Pour l'instant il s'agit d'une simulation GNS3**
 
@@ -260,5 +262,3 @@ Règles de filtrage
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/5dd382e0-9470-4bbe-a348-172185a94400)
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/2da9190b-27b7-4751-a33a-e3673f03effa)
 </details>
-
-Source : [Configurer un VPN IPsec site à site](https://www.provya.net/?d=2020/02/11/08/22/01-pfsense-configurer-un-vpn-ipsec-site-a-site)
