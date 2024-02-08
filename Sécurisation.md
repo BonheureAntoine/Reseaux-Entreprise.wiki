@@ -36,12 +36,13 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
 </details>
 
    DNS
-
 - ### <details><summary> **Port 80:** </summary> ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/6df1516f-2c05-409f-a9c3-76914206a306)
 </details>
 
    HTTP
-- ### Port 443: 
+- ### <details><summary> **Port 443:** </summary> ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/c5cd863f-e47b-47d2-b8b6-1da5c62a3a54)
+</details>
+
    HTTPS
 - ### Port 67-68: 
    - **Port 67:** Bootstrap protocol server. Utilisé par les serveurs DHCP pour communiquer les informations d'adressage aux clients DHCP distants [ RFC 951 ] 
