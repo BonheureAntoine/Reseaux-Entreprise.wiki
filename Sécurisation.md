@@ -126,9 +126,7 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
 
    NetScaler pour utiliser l'authentification et les privilèges Active Directory
 
-- ### <details><summary> **Port 49:** </summary>
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/dee1794e-1bf8-4b80-980e-77d7c72752db)
-
+- ### <details><summary> **Port 49:** </summary>![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/dee1794e-1bf8-4b80-980e-77d7c72752db)
 </details>
 
    TACACS Login Host Protocol
