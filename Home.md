@@ -43,6 +43,9 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 - [ ] tableau récap des droits d'accès
 - [ ] script: création, suppression(soft), etc. des users
 
+## DHCP
+- [X] un DHCP sur l'AD pour les clients windows
+
 ## NTP
 - [ ] un serveur NTP utilisé par toutes les machines
 
