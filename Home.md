@@ -77,5 +77,8 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 - [X] Un VPN pour l'accès au proxmox pour l'équipe
 ## Tunnel Inter site
 ## Logging centralisé
+- [ ] Syslog installé sur tout les services pertinents
+- [ ] Serveur syslog
+
 ## Monitoring (ressources server & réseaux)
 ## tout service pertinent [stretch goal]
