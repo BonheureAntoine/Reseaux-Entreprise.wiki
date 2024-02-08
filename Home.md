@@ -50,8 +50,13 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 - [ ] un serveur NTP utilisé par toutes les machines
 
 ## DNS
-- [ ] un DNS publique contenant les records pour: Le site web
-- [ ] un SOA interne pour les machines: [TBD]
+- [ ] un DNS publique (sur le pfsense) contenant les records pour:
+      - Le site web
+- [ ] un SOA interne (dans l'AD) pour les machines:
+      - Proxy web
+      - AD
+      - DB
+      - Monitoring
 
 ## Site WEB
 - [ ] /!\ RGPD & sécurité
