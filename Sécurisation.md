@@ -46,13 +46,11 @@ Network Time Protocol (NTP) - utilisé pour la synchronisation temporelle [ RFC 
 
 > [!IMPORTANT]
 > *Éventuels risques liés à la sécurité :*
-> Il fournit à la fois des informations et une voie d'attaque possible pour les intrus. Les informations recueillies peuvent inclure la disponibilité du système, le temps écoulé depuis la réinitialisation, le pkt du serveur de temps, les statistiques d'E/S et de mémoire et la liste des pairs NTP. Si un hôte est susceptible de modifier l'heure via ntp, un attaquant peut éventuellement :
+> Il fournit à la fois des informations et une voie d'attaque possible pour les intrus. Les informations recueillies peuvent inclure la disponibilité du > système, le temps écoulé depuis la réinitialisation, le pkt du serveur de temps, les statistiques d'E/S et de mémoire et la liste des pairs NTP. Si un > hôte est susceptible de modifier l'heure via ntp, un attaquant peut éventuellement :
 
-- 1) Exécuter des attaques par relecture en utilisant les tickets OTP et Kerberos capturés avant leur expiration.
-
-- 2) Arrêtez l'exécution des tâches cron liées à la sécurité ou faites-les s'exécuter à des moments incorrects.
-
-- 3) Rendre les journaux du système et d'audit peu fiables car le temps est modifiable.
+> - 1) Exécuter des attaques par relecture en utilisant les tickets OTP et Kerberos capturés avant leur expiration.
+> - 2) Arrêtez l'exécution des tâches cron liées à la sécurité ou faites-les s'exécuter à des moments incorrects.
+> - 3) Rendre les journaux du système et d'audit peu fiables car le temps est modifiable.
 
 
 - PORT 135: 
