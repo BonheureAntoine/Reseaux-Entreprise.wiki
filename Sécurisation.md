@@ -121,8 +121,7 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
 
    Kerberos (v5)
 
-- ### <details><summary> **Port 49155:** </summary>![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/09b8d0da-94c9-40eb-ad2a-c73c370fad8f)
+- ### <details><summary> **Port 155:** </summary>![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/9af47d58-a1b9-4a9e-bf7e-8f9892c485ad)
 </details>
 
-   Ports dynamiques et/ou privés 
-
+   NetScaler pour utiliser l'authentification et les privilèges Active Directory
