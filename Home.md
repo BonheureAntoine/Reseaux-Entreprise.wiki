@@ -55,6 +55,8 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 - [ ] 
 
 ## Reverse proxy/load balancer
+- [ ] Un reverse proxy qui redirige vers le site web
+- [ ] Un load balancer qui répartit la charge sur plusieurs instances du site web
 ## Firewall
 ## Tunnel Inter site
 ## Logging centralisé
