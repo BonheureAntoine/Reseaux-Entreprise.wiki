@@ -59,7 +59,8 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 * Monitoring
 
 ## Site WEB
-- [ ] /!\ RGPD & sécurité
+- [X] Docker Web avec scalabilité horizontale
+- [X] /!\ RGPD & sécurité
 - [ ]
 
 ## DB
