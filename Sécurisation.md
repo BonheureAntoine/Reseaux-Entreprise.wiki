@@ -32,7 +32,7 @@ Explications :
 
 Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. Voici la liste des ports ouverts avec son explication.
 
-- ### **Port 53:** 
+- <details><summary> ### **Port 53:** </summary> <details> 
    DNS
 - ### Port 80: 
    HTTP
