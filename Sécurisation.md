@@ -6,11 +6,32 @@ Rappel du schéma :
 
 ### Zone WAN
 
-Voici les règles mises pour la zone WAN
+<details>
 
-Screen à mettre : 
+<summary>Voir les détails</summary>
+
+Voici les règles mises pour la zone WAN : 
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/49fa6bfb-f4e9-40e3-be18-c4e393cc243f)
 
 Explications : 
+
+- BLOCK ANY : Blocage par défaut des paquets IPV6 
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/175c4f70-34ca-4cd4-84c9-637adf79fc78)
+
+- OPENVPN : Autorisation des paquets ICMP et UDP vers le port 1194 du VPN
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/cab01665-1cc9-4b5b-8194-79ec995d8287)
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/edac1279-1abd-469d-b899-25e8fb172c7f)
+
+- ALLOWED SERVICES : Autorisation des paquets HTTP (port 80) et HTTPS (port 443)
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/b86511de-0940-44e4-acd1-5aeb4db1761a)
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/3ab122c5-24b6-4665-b7ac-fc6a8205bec5)
+
 
 ### Zone VLAN-SERVER
 
@@ -102,7 +123,5 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
 - ### <details><summary> **Port 49155:** </summary>![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/09b8d0da-94c9-40eb-ad2a-c73c370fad8f)
 </details>
 
-   Ports dynamiques et/ou privés
-
-## Screen à mettre : 
+   Ports dynamiques et/ou privés 
 
