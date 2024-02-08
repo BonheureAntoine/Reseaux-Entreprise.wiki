@@ -51,7 +51,7 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 
 ## DNS
 - [ ] un DNS publique (sur le pfsense) contenant les records pour:
-      - Le site web
+* Le site web
 - [ ] un SOA interne (dans l'AD) pour les machines:
 * Proxy web
 * AD
