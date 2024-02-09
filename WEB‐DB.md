@@ -12,4 +12,5 @@ Le site possède des formations qui permettent d'apprendre des tonnes de choses.
 
 # Configuration de la DB en lien avec le serveur web
 
+Le base de données est liées grâce à un 
 La base de données utilise un volume persistant qui permet, malgré un reboot de Docker ou la mise hors tension de cette base de données, de garder les données. Lors de l'initialisation du volume pour la db ou a chaque changement de DB, il faut exécuter la commande : ```npx prisma db push``` sur un des conteneurs web. Elle permet de mettre à jour le schéma de la DB.
