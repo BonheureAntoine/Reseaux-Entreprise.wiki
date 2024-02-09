@@ -19,6 +19,8 @@ server {
     }
 }
 ```
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/93054207/600047c4-040e-4169-b3a3-860e5d01a4c4)
+
 L'upstream "bolt" contiens l'ensemble des adresses contenant le site, sur lesquelles la charge sera répartie.
 
 "proxy_pass" indique que le proxy redirige vers les adresses de l'upstream bolt.
