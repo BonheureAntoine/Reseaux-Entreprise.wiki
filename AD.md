@@ -1,3 +1,7 @@
+## Utilisateurs
+
+Chaque membre du possède un compte dans l'active directory.
+
 ## Détails des groupes
 | Nom | scope | type |
 | --- | --- | --- |
@@ -29,7 +33,11 @@ Justification : Si le groupe "Invités" doit être utilisé dans différents dom
 
 ## Service DNS
 
+**Configuration de la zone directe bolt.mom**  
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/115146900/008d2946-72e3-4342-8c19-b5c91c08787d)  
 
+**Configuration de la zone inverse 168.192.in-addr.arpa**  
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/115146900/1a3355db-91e2-47b3-855e-4b446dddf958)  
 
 ## Sevice NTP
 
@@ -45,3 +53,8 @@ Création d'une nouvelle GPO nommée "NTP server" et ajout du domain controller 
 </details>  
 
 [Tutoriel NTP server suivi](https://learn.microsoft.com/en-us/services-hub/unified/health/remediation-steps-ad/configure-the-root-pdc-with-an-authoritative-time-source-and-avoid-widespread-time-skew)
+
+## Partage de fichier
+
+* Chaque utilisateur à access à son disque Home personnel.
+* Le département IT possède un disque réseau partagé.
