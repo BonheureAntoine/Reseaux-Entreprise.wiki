@@ -39,10 +39,8 @@ Explications :
 ### Zone VLAN-SERVER
 
 Voici les règles mises pour la zone WAN
-
-Screen à mettre : 
-
-Explications : 
+<details><summary> Config </summary>![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/b0f546fe-25cf-4194-9346-c5b2ecec254e)
+<details>
 
 ### Zone VLAN-DMZ
 
