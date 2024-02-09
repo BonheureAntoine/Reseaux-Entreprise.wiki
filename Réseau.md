@@ -134,11 +134,7 @@ access-class 1 in
 </details>
 
 <details>
-<summary> SW-3: Les switchs L3 ont été configurés avec VTP, HSRP, LACP, OSPF.
-
-Les vlans configurés sur les switch L3 ont la commande "ip-helper adress" pour rediriger au bon endroit les requêtes envoyés par les clients DHCP
-
-Pour ne pas envoyer tout le traffic sur le même switch L3, Les Vlans 30 et 110 ont une priorité supérieur sur celui de droite et les Vlans 10 et 20 passeront en priorité sur celui de gauche. </summary>
+<summary> SW-3 </summary>
 
 ```
 conf t  
@@ -210,7 +206,11 @@ access-class 1 in
 </details>
 
 <details>
-<summary> SWL3-L </summary>
+<summary> SWL3-L : Les switchs L3 ont été configurés avec VTP, HSRP, LACP, OSPF.
+
+Les vlans configurés sur les switch L3 ont la commande "ip-helper adress" pour rediriger au bon endroit les requêtes envoyés par les clients DHCP
+
+Pour ne pas envoyer tout le traffic sur le même switch L3, Les Vlans 30 et 110 ont une priorité supérieur sur celui de droite et les Vlans 10 et 20 passeront en priorité sur celui de gauche.</summary>
 
 ```
 conf t  
