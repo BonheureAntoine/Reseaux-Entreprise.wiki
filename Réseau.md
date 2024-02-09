@@ -4,7 +4,13 @@
 
 # Configs cisco (matériel physique)
 <details>
-<summary> R0 </summary>
+<summary> R0: Le router étant connecté à internet propage la route par défault et possède du routage dynamique avec ospf.
+
+De plus, la NAT est configuré sur le router pour permettre à certains VLAN de se connecter via des protocols et des ports spécifiques.
+
+Aisni, le port 53, 80, 443, 1194 ont été traités.
+
+Une route statique a été implémentée sur le router pour palier un problème lié à OSPF sur le pfsense.</summary>
 
 ```  
 conf t  
@@ -54,7 +60,9 @@ default-information originate
 </details>
 
 <details>
-<summary> SW-1 </summary>
+<summary> SW-1: Nous avons attribuer un switch pour la fonction vswitch et un pour le TrueNas.
+
+Sur ces switchs, les configurations sont très basiques avec du SSH, un peu de sécurité console et une interface dans le vlan 30 pour que l'IT puissent s'y connecter. </summary>
 
 ```
 conf t  
@@ -126,7 +134,11 @@ access-class 1 in
 </details>
 
 <details>
-<summary> SW-3 </summary>
+<summary> SW-3: Les switchs L3 ont été configurés avec VTP, HSRP, LACP, OSPF.
+
+Les vlans configurés sur les switch L3 ont la commande "ip-helper adress" pour rediriger au bon endroit les requêtes envoyés par les clients DHCP
+
+Pour ne pas envoyer tout le traffic sur le même switch L3, Les Vlans 30 et 110 ont une priorité supérieur sur celui de droite et les Vlans 10 et 20 passeront en priorité sur celui de gauche. </summary>
 
 ```
 conf t  
