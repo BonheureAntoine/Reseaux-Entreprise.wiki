@@ -7,7 +7,7 @@ Dans le dossier /etc/nginx/sites-enabled/, on a ajouté un fichier nommé "load-
 
 ```
 upstream bolt {
-    server 192.168.5.1:3001;
+    server 192.168.5.2:3001;
     #...
 }
 
