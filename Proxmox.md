@@ -16,6 +16,25 @@ On a utilisé plusieurs switchs virtuels. Il était assez simple de les faire vi
 Ensuite il était possible d'installer ce switch virtuel sur une VM, afin que la VM ait une nouvelle interface.
 
 Un détail intéressant était que les switchs virtuels qui étaient nommés de la même manière sur les Proxmox d'un même cluster étaient connectés. Ce qui permetait de migrer des VMs sans se soucier de la connectivité (*il faut être sûr que les switchs virtuels étaient bien connectés de la même manière*).
+
+De plus ils éatient possible de créer des sous-interfaces afin d'avoir l'interface dans un VLAN. Il n'était pas possible de le faire via l'interface grphique, mais en configurant le fichier `/etc/network/interfaces`.
+
+```
+auto vmbr3.30
+iface vmbr3.30 inet static
+        address 192.168.3.4/24
+        gateway 192.168.3.254
+        bridge-stp off  
+        bridge-fd 0
+        bridge-vlan-aware yes
+        bridge-vids 2-4094
+
+auto vmbr3
+iface vmbr3 inet manual
+        bridge_ports eno4
+#LAN
+```
+
 ## VMs implémentées
 
 1 VM Windows Server pour l'AD
