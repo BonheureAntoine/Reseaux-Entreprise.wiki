@@ -3035,6 +3035,8 @@ Vous trouverez ci-dessous la configuration sous format XML de notre firewall.
 	<shaper>
 	</shaper>
 	<nat></nat>
-</pfsense>```
+</pfsense>
+
+```
 
 </details>
