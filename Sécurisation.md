@@ -3044,7 +3044,7 @@ Vous trouverez ci-dessous la configuration sous format XML de notre firewall.
 <details>
 <summary> Config Pfsense </summary>
 
-
+```
 <?xml version="1.0"?>
 <pfsense>
 	<version>23.3</version>
@@ -6199,5 +6199,5 @@ Vous trouverez ci-dessous la configuration sous format XML de notre firewall.
 		<separator></separator>
 	</nat>
 </pfsense>
-
+```
 </details>
