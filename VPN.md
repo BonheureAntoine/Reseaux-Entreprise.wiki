@@ -200,9 +200,16 @@ e48d6d0a22037c1bf71efae397732d08
 
 # Configuration du VPN site to site
 
+REMARQUE : L'équipe A n'ayant pas pu réaliser cette partie, nous avons du utiliser des addresses fictif pour le LAN et VLAN Server du site A. Nous n'avons pu completer la phase 1, 2 et les règles sur notre firewall. De ce faite nous avons était obliger de réaliser une simulation sur GNS3 avec deux FW et 2 sites distants. N'ayant aucuns services dans la simulation, nous avons pu tester que le protocole ICMP (Ping) entre les deux sites.   
+
+Nous avons choisi comme 
+- Addresse fictive pour le LAN du site A : 10.0.0.0
+- Adresse fictive pour le VLAN Server du site A : 10.1.0.0
+- Adresse fictive de l'AD du site A : 10.1.0.1
+
 Pour la configuration du VPN Site-to-Site(IPsec), nous nous référons à ce [tutoriel](https://www.provya.net/?d=2020/02/11/08/22/01-pfsense-configurer-un-vpn-ipsec-site-a-site).
 
-Nous allons permettre uniquement les requêtes du LAN du site A qui vont vers l'AD du site B et inversement.
+Nous allons permettre uniquement les requêtes du LAN du site A qui vont vers l'AD du site B et inversement. Si les employés du site A vont dans l'entreprise B, ils devront toujours avoir accès à leurs comptes et leurs mails au sein de l'entreprise.
 
 <details>
 <summary> 
@@ -218,9 +225,12 @@ Configuration de la Phase 1
 Configuration de la Phase 2
 </summary>
 
+Phase 2 du LAN
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/2100bb7b-6860-4f62-95f5-e6183bef00e7)
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/1f749050-dc77-4b6a-927f-4635e073c8df)
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/75ed17a2-98b7-49da-9ed0-4fb91d59cbf3)
+
+Phase 2 du VLAN Server
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/0bb74ae3-89a6-47a4-b531-708ce175e69b)
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/d70a3e07-cb4a-4b42-b1b5-18bda3beff3e)
 </details>
 
@@ -230,11 +240,12 @@ Règles de filtrage
 </summary>
 Règle de filtrage dans la simulation GNS3
 
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/fce9b719-239f-42df-b054-30666b847509)
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/5dd382e0-9470-4bbe-a348-172185a94400)
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/2da9190b-27b7-4751-a33a-e3673f03effa)
 
+
 Règle de filtrage sur le firewall
+
 Comme nous avons une dizaine de règles à appliquer et que nous devons les dupliquer sur l'interface "LAN" et l'interface "IPSec" pour que le tunnel VPN fonctionne. Mr. Schalkwijk nous a autoriser à les écrires uniquement sur une interface. Nous avons donc choisi l'interface LAN où la source est le site B (notre entreprise) et la destination est le site A (l'entreprise A).
 
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/2c2ce7ec-2d12-4d47-9788-26a702042741)
