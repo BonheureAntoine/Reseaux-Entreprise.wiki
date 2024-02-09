@@ -15,3 +15,20 @@ Le site possède des formations qui permettent d'apprendre des tonnes de choses.
 Le base de données est liées grâce à un docker-compose.yml décrit dans la section [Docker](https://github.com/BonheureAntoine/Reseaux-Entreprise/wiki/Docker).
 
 La base de données utilise un volume persistant qui permet, malgré un reboot de Docker ou la mise hors tension de cette base de données, de garder les données. Lors de l'initialisation du volume pour la db ou a chaque changement de DB, il faut exécuter la commande : ```npx prisma db push``` sur un des conteneurs web. Elle permet de mettre à jour le schéma de la DB.
+
+# Authentification
+On utilise la librairie open-source Auth.js qui permet de gérer le flow d'authentification plus rapidement et facilement.
+
+Auth.js vient de base avec :
+- Cookies signés, préfixés et server-only.
+- Protection CSRF intégrée
+- Ne dépend pas de JavaScript côté client
+- Sessions JWT chiffrées
+
+On a implémenté : 
+- Login, register
+- Lors du register, on envoie un email de vérification pour vérifier l'identité de la personne.
+- un système de password reset qui envoie un mail pour reset le mot de passe
+- OAuth avec google, github
+- Authentification à double facteur
+- rate-limiter
