@@ -1,4 +1,6 @@
-# Configuration du DHCP sur le Windows Server
+# DHCP
+
+## Configuration du DHCP sur le Windows Server
 
 Le service DHCP a été utilisé pour donner des adresses aux machines du VLAN-LAN
 
