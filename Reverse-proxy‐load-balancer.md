@@ -6,10 +6,8 @@ Dans le dossier /etc/nginx/sites-enabled/, on a ajouté un fichier "load-balance
 
 ```
 upstream bolt {
-    server localhost:3000;  # Remplacez localhost:3000 par les adresses et ports de vos instances Next.js
-    server localhost:3001;
-    server localhost:3002;
-    server localhost:3003;
+    server 192.168.5.1:3001;
+    #...
 }
 
 server {
@@ -17,11 +15,6 @@ server {
 
     location / {
         proxy_pass http://bolt;
-        proxy_http_version 1.1;
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection 'upgrade';
-        proxy_set_header Host $host;
-        proxy_cache_bypass $http_upgrade;
     }
 }
 ```
