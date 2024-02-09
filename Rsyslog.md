@@ -198,3 +198,4 @@ Ouvrir le programme. Dans l'arborescence aller dans `RulesSets > Default Ruleset
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114523210/3f9fdbf2-d0ae-4339-860a-3ff64888ad6c)
 </details>
 
+Attention cette pratique aura pour but de menttre tous les logs dans le même fichier
