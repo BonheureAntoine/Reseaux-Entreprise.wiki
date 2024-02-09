@@ -202,10 +202,19 @@ e48d6d0a22037c1bf71efae397732d08
 
 **REMARQUE** : L'équipe A n'ayant pas pu réaliser cette partie, nous avons du utiliser des adresses fictif pour le LAN et VLAN Server du site A. Nous n'avons pu compléter la phase 1, 2 et les règles sur notre firewall. De ce faite, nous avons était obliger de réaliser une simulation sur GNS3 avec deux FW et 2 sites distants. N'ayant aucuns services dans la simulation, nous avons pu tester que le protocole ICMP (Ping) entre les deux sites.   
 
+<details>
+<summary> 
+Voici le schéma utilisé pour la simulation sur GNS3
+</summary>
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/3c743971-17a6-4ffb-944f-2693a8b534f1)
+
+</details>
+
 Nous avons choisi comme 
 - Adresse fictive pour le LAN du site A : `10.0.0.0`
-- Aresse fictive pour le VLAN Server du site A : `10.1.0.0`
-- Aresse fictive de l'AD du site A : `10.1.0.1`
+- Adresse fictive pour le VLAN Server du site A : `10.1.0.0`
+- Adresse fictive de l'AD du site A : `10.1.0.1`
 
 Pour la configuration du VPN Site-to-Site(IPsec), nous nous référons à ce [tutoriel](https://www.provya.net/?d=2020/02/11/08/22/01-pfsense-configurer-un-vpn-ipsec-site-a-site).
 
