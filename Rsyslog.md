@@ -3,7 +3,7 @@
 
 Installation des dépendences Rsyslog:
 
-`apt-get install rsyslog -y`
+`apt install rsyslog`
 
 Vérifier avec:
 
