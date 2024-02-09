@@ -10,16 +10,6 @@ Le serveur web permet de se connecter soit avec un mot de passe et une adresse m
 
 Le site possède des formations qui permettent d'apprendre des tonnes de choses.
 
-# Schéma DB
-![prisma-erd](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/116266177/283e9d4d-c5e0-4e5f-9ae8-5881cc0059ef)
-
-
-# Configuration de la DB en lien avec le serveur web
-
-Le base de données est liées grâce à un docker-compose.yml décrit dans la section [Docker](https://github.com/BonheureAntoine/Reseaux-Entreprise/wiki/Docker).
-
-La base de données utilise un volume persistant qui permet, malgré un reboot de Docker ou la mise hors tension de cette base de données, de garder les données. Lors de l'initialisation du volume pour la db ou a chaque changement de DB, il faut exécuter la commande : ```npx prisma db push``` sur un des conteneurs web. Elle permet de mettre à jour le schéma de la DB.
-
 # Authentification
 On utilise la librairie open-source Auth.js qui permet de gérer le flow d'authentification plus rapidement et facilement.
 
@@ -36,4 +26,17 @@ On a implémenté :
 - OAuth avec google, github
 - Authentification à double facteur
 - rate-limiter
+
+
+# Schéma DB
+![prisma-erd](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/116266177/283e9d4d-c5e0-4e5f-9ae8-5881cc0059ef)
+
+
+# Configuration de la DB en lien avec le serveur web
+
+Le base de données est liées grâce à un docker-compose.yml décrit dans la section [Docker](https://github.com/BonheureAntoine/Reseaux-Entreprise/wiki/Docker).
+
+La base de données utilise un volume persistant qui permet, malgré un reboot de Docker ou la mise hors tension de cette base de données, de garder les données. Lors de l'initialisation du volume pour la db ou a chaque changement de DB, il faut exécuter la commande : ```npx prisma db push``` sur un des conteneurs web. Elle permet de mettre à jour le schéma de la DB.
+
+
 
