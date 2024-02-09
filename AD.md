@@ -45,9 +45,3 @@ Création d'une nouvelle GPO nommée "NTP server" et ajout du domain controller 
 </details>  
 
 [Tutoriel NTP server suivi](https://learn.microsoft.com/en-us/services-hub/unified/health/remediation-steps-ad/configure-the-root-pdc-with-an-authoritative-time-source-and-avoid-widespread-time-skew)
-
-## Service DHCP
-
-Le service DHCP a été utilisé pour donner des adresses aux machines du VLAN-LAN
-
-[Tutoriel DHCP suivi pour windows server](https://serverspace.io/fr/support/help/how-to-configure-a-dhcp-server-in-windows-server-2016/#:~:text=DHCP%20est%20un%20protocole%20de,et%20lib%C3%A8re%20les%20adresses%20inutilis%C3%A9es.)
