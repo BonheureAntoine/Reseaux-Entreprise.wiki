@@ -41,3 +41,5 @@ La sécurisation https sera faite grace à certbot, suivant [ce tutoriel](https:
 
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/93054207/8d464f43-2ba6-4a8f-a2fa-54d079b52cce)
 
+Attention certbot met ses modification sur la config default, les 4 lignes importantes ont été deplacées dans la config load-balancer.conf
+
