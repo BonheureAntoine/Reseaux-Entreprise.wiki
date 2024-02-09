@@ -1,4 +1,4 @@
-# Configuration du VPN client to site pour les clients
+# Configuration du VPN client to site pour les employés
 
 Pour la configuration du VPN (OpenVPN), nous nous référons à ce [tutoriel](https://www.comparitech.com/blog/vpn-privacy/openvpn-server-pfsense/).
 
