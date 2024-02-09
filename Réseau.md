@@ -185,7 +185,11 @@ switchport mode trunk
 ! vers port PC-haut  
 int F0/3  
 switchport mode access   
-switchport access vlan 10   
+switchport access vlan 10 
+
+int F0/10
+switchport mode access   
+switchport access vlan 10 
 
 ! vers port PC-haut  
 int F0/4  
