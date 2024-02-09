@@ -6,6 +6,16 @@ Mise en place de 3 proxmox sur un cluster.
 
 Mise en place d'un trueNAS en NFS, il stocke les disques des VM et les ISOs
 
+### Interfaces :
+On a utilisé plusieurs switchs virtuels. Il était assez simple de les faire via l'interface graphique. Il faut d'habord créer un bridge sur le Proxmox avec l'interface physique. 
+<details>
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/67206102/b4dfaa5e-24fb-4925-9ced-ce6cf430cd4d)
+</details>
+
+Ensuite il était possible d'installer ce switch virtuel sur une VM, afin que la VM ait une nouvelle interface.
+
+Un détail intéressant était que les switchs virtuels qui étaient nommés de la même manière sur les Proxmox d'un même cluster étaient connectés. Ce qui permetait de migrer des VMs sans se soucier de la connectivité (*il faut être sûr que les switchs virtuels étaient bien connectés de la même manière*).
 ## VMs implémentées
 
 1 VM Windows Server pour l'AD
