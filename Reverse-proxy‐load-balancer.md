@@ -1,5 +1,6 @@
+# Reverse proxy-load balancer
 
-# Configuration d'une machine Nginx en tant que Reverse proxy‐load balancer:
+## Configuration d'une machine Nginx en tant que Reverse proxy‐load balancer:
 
 Dans le dossier /etc/nginx/sites-enabled/, on a ajouté un fichier nommé "load-balancer" avec ceci:
 
