@@ -229,6 +229,8 @@ Configuration de la Phase 2
 Règles de filtrage 
 </summary>
 
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/2c2ce7ec-2d12-4d47-9788-26a702042741)
+
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/fce9b719-239f-42df-b054-30666b847509)
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/5dd382e0-9470-4bbe-a348-172185a94400)
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/2da9190b-27b7-4751-a33a-e3673f03effa)
