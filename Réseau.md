@@ -65,7 +65,9 @@ default-information originate
 <details>
 <summary> SW-1: Nous avons attribuer un switch pour la fonction vswitch et un pour le TrueNas.
 
-Sur ces switchs, les configurations sont très basiques avec du SSH, un peu de sécurité console et une interface dans le vlan 30 pour que l'IT puissent s'y connecter. </summary>
+Sur ces switchs, les configurations sont très basiques avec du SSH, un peu de sécurité console et une interface dans le vlan 30 pour que l'IT puissent s'y connecter. 
+
+Un port est configuré en mode access pour le vlan 10 et une autre le vlan 30(IT). des trunk avec allowed le vlan 10 30 et 110 sont présent sur les autres interfaces </summary>
 
 ```
 conf t  
@@ -211,9 +213,9 @@ access-class 1 in
 <details>
 <summary> SWL3-L : Les switchs L3 ont été configurés avec VTP, HSRP, LACP, OSPF.
 
-Les vlans configurés sur les switch L3 ont la commande "ip-helper adress" pour rediriger au bon endroit les requêtes envoyés par les clients DHCP
+Les vlans (int) 10 et 30 sur les switch L3 ont la commande "ip-helper adress" pour rediriger au bon endroit les requêtes envoyés par les clients DHCP
 
-Pour ne pas envoyer tout le traffic sur le même switch L3, Les Vlans 30 et 110 ont une priorité supérieur sur celui de droite et les Vlans 10 et 20 passeront en priorité sur celui de gauche.</summary>
+Pour ne pas envoyer tout le traffic sur le même switch L3, Les Vlans 30 et 110 ont une priorité supérieur sur celui de droite et le Vlans 10 passe en priorité sur celui de gauche.</summary>
 
 ```
 conf t  
