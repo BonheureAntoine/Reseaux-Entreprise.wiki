@@ -17,9 +17,12 @@ server {
     location / {
         proxy_pass http://bolt;
     }
+ssl_certificate /etc/letsencrypt/live/www.bolt.mom/fullchain.pem; ssl_certificate_key /etc/letsencrypt/live/www.bolt.mom/privkey.pem;
+include /etc/letsencrypt/options-ssl-nginx.conf:
+ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;
 }
 ```
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/93054207/600047c4-040e-4169-b3a3-860e5d01a4c4)
+
 
 L'upstream "bolt" contiens l'ensemble des adresses contenant le site, sur lesquelles la charge sera répartie.
 
