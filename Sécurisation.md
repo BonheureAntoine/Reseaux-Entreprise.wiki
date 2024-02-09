@@ -74,6 +74,15 @@ Explications :
 
 Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. Voici la liste des ports ouverts avec son explication.
 
+<details> <summary> voir les détails </summary>
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/c65e5819-a8a1-46f3-8ad5-25d55b4b5efa)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/f4fe6d47-a820-41ce-add5-dcdc50ae21a4)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/bae55510-3fe4-4dde-ba4a-d80537f4c7c2)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/4df96121-1ec6-4ff2-a4d1-ea89d32f8916)
+
+</details>
+
 
 - ### <details><summary> **Port 53:** </summary> ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/4dbb768f-9be1-4ad5-8ff6-f122db435a3b)
 </details>
