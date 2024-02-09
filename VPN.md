@@ -265,7 +265,9 @@ Comme nous avons une dizaine de règles à appliquer et que nous devons les dupl
 
 <details>
 <summary> 
-Voici la preuve que le tunnel de la simulation sur GNS3 fonctionne. Nous arrivons à pinguer le client du site B depuis le client du site A.
+Voici la preuve que le tunnel de la simulation sur GNS3 fonctionne. 
+
+Nous arrivons à pinguer le client du site B depuis le client du site A.
 </summary>
 
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92320485/ec5ebfab-5fd9-42a1-a710-3e933aba7dd9)
