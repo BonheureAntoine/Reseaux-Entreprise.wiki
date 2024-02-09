@@ -34,14 +34,14 @@ Justification : Si le groupe "Invités" doit être utilisé dans différents dom
 ## Service DNS
 
 **Configuration de la zone directe bolt.mom**  
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/115146900/008d2946-72e3-4342-8c19-b5c91c08787d)  
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/115146900/24234acf-8486-4a0a-b108-7118c8e72f53)  
 
 **Configuration de la zone inverse 168.192.in-addr.arpa**  
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/115146900/1a3355db-91e2-47b3-855e-4b446dddf958)  
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/115146900/39365367-ab5b-41cf-8ae7-57e3b98d2766)  
 
 ## Sevice NTP
 
-Création d'une nouvelle GPO nommée "NTP server" et ajout du domain controller dans le panneau "Security Filtering" de la console GPO car il détient le role de "PDC Emulator"
+Création d'une nouvelle GPO nommée "NTP server" et ajout du domain controller dans le panneau "Security Filtering" de la console GPO car il détient le role de "PDC Emulator" de la forest bolt.mom
 
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/115146900/17c22af8-9646-4e63-9e57-ae11bc46d6a2)
 
