@@ -1,4 +1,6 @@
-# Configuration firewall
+# Sécurisation
+
+## Configuration firewall
 
 Rappel du schéma : 
 
