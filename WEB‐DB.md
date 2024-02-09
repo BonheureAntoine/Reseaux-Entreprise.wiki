@@ -1,5 +1,7 @@
 # Architecture Web
 On a utiliser une VM se situant dans un PROXMOX. Dans cette VM on utilise Portainer qui permet de gèrer des conteneurs Docker. 
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92597536/8bbfc713-e994-4b69-8e80-6ffb0668c0db)
+
 
 # Configuration du serveur web
 
