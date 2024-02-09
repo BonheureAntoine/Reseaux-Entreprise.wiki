@@ -1,11 +1,11 @@
+# Docker
 
-
-# Portainer
+## Portainer
 
 On utilise Portainer qui permet de gérer plus facilement la mise en place automatique des services Docker. Portainer est configuré pour qu'il check toutes les 5 minutes s'il y a un nouveau push dans le Github du projet et s'il en trouve un, il pull et mets à jour les conteneurs.
 Dans Portainer, on à indiqué toutes les variables d'environnements qui ne sont évidemment pas sur le Github pour des raisons de sécurité.
 
-# Conteneurs Dockers pour le web
+## Conteneurs Dockers pour le web
 
 Ces conteneurs Docker se trouve dans un docker-compose.yml pour facilité la liaison des services.
 
