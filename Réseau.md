@@ -254,7 +254,6 @@ interface Vlan30
 !
 interface Vlan110
  ip address 192.168.11.2 255.255.255.0
- ip helper-address 192.168.2.1
  standby version 2
  standby 110 ip 192.168.11.1
  standby 110 priority 95
@@ -336,7 +335,6 @@ interface Vlan30
 !
 interface Vlan110
  ip address 192.168.11.3 255.255.255.0
- ip helper-address 192.168.2.1
  standby version 2
  standby 110 ip 192.168.11.1
  standby 110 preempt
