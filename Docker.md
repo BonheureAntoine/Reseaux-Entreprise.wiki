@@ -18,3 +18,8 @@ Le serveur web est dupliqué 2 fois, ils possèdent la même adresses IP mais le
 
 ### Conteneurs Postgres
 Pour que les conteneurs réussissent a se connecter à la base de données, il faut qu'elle ai un port et une adresse IP fixe. Ils sont donc décrits dans le docker-compose.yml. 
+
+
+# Portainer
+
+On a mis en place un container Portainer pour gérer, pull et déployer la partie web depuis le repository github. On utilise le gitOps proposé par portainer pour pull et déployer automatiquement le docker-compose.yml sans downtime.
