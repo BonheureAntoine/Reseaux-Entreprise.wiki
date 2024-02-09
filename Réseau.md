@@ -1,5 +1,6 @@
 # shéma d'infra
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/93054207/8bda7c4e-0430-4bad-aca8-7a0ec5679efd)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/93054207/3ccf4958-6ca8-4651-ba67-efc5b4f8147e)
+
 
 # Configs cisco (matériel physique)
 <details>
