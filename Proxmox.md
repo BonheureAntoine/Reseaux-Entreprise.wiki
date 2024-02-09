@@ -1,10 +1,12 @@
-# Configuration du Proxmox
+# Proxmox  
+
+## Configuration du Proxmox
 
 Mise en place de 3 proxmox sur un cluster.
 
 Mise en place d'un trueNAS en NFS, il stocke les disques des VM et les ISOs
 
-# VMs implémentées
+## VMs implémentées
 
 1 VM Windows Server pour l'AD
 
@@ -16,7 +18,7 @@ Mise en place d'un trueNAS en NFS, il stocke les disques des VM et les ISOs
 
 1 VM Ubuntu pour le monitoring
 
-## Mise en place d'un ubuntu basique
+### Mise en place d'un ubuntu basique
 
 On peut modifier l'adresse IP dans /etc/netplan/
 
