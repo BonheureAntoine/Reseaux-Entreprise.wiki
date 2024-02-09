@@ -60,7 +60,7 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 
 ## NTP
 
-- [ ] Un serveur NTP utilisé par toutes les machines
+- [X] Un serveur NTP utilisé par toutes les machines
 
 ## DNS
 
