@@ -14,7 +14,7 @@ Rappel du schéma :
 
 Voici les règles mises pour la zone WAN : 
 
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114411228/49fa6bfb-f4e9-40e3-be18-c4e393cc243f)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/92795126/53663921-f9c8-4ecf-a855-86eeaa6e4385)
 
 Explications : 
 
