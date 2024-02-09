@@ -66,7 +66,7 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 
 - [X] Un DNS publique (sur le pfsense) contenant les records pour:
 * Le site web
-- [ ] Un SOA interne (dans l'AD) pour les machines:
+- [X] Un SOA interne (dans l'AD) pour les machines:
 * Proxy web
 * AD
 * DB
@@ -76,7 +76,7 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 
 - [X] Docker Web avec scalabilité horizontale
 - [X] /!\ RGPD & sécurité
-- [ ]
+- [X] client web
 
 ## DB
 
@@ -84,8 +84,8 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 
 ## Reverse proxy/load balancer
 
-- [ ] Un reverse proxy qui redirige vers le site web
-- [ ] Un load balancer qui répartit la charge sur plusieurs instances du site web
+- [X] Un reverse proxy qui redirige vers le site web
+- [X] Un load balancer qui répartit la charge sur plusieurs instances du site web
 
 ## Firewall
 
@@ -103,7 +103,7 @@ Vous avez carte blanche pour prendre toutes les initiatives qui vous paraissent 
 ## Logging centralisé
 
 - [ ] Syslog installé sur tout les services pertinents
-- [ ] Serveur syslog
+- [X] Serveur syslog
 
 ## Monitoring (Ressources server & réseaux)
 ## Tout service pertinent [Stretch goal]
