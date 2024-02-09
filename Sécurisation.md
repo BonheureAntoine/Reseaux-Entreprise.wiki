@@ -174,6 +174,8 @@ Heureusement que nous avons télécharger le fichier XML le vendredi matin car p
 
 </details>
 
+### Config PfSense XML
+
 <details>
 <summary> 
 Vous trouverez ci-dessous la configuration sous format XML de notre firewall.
