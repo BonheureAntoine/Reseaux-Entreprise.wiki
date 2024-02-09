@@ -1,9 +1,11 @@
-# Conteneurs Docker
 
-## Conteneurs Dockers pour le web
+
+# Portainer
 
 On utilise Portainer qui permet de gérer plus facilement la mise en place automatique des services Docker. Portainer est configuré pour qu'il check toutes les 5 minutes s'il y a un nouveau push dans le Github du projet et s'il en trouve un, il pull et mets à jour les conteneurs.
-Dans Portainer, on à indiqué toutes les variables d'environnements qui ne sont évidemment pas sur le Github pour des raisons de sécurité. 
+Dans Portainer, on à indiqué toutes les variables d'environnements qui ne sont évidemment pas sur le Github pour des raisons de sécurité.
+
+# Conteneurs Dockers pour le web
 
 Ces conteneurs Docker se trouve dans un docker-compose.yml pour facilité la liaison des services.
 
@@ -18,8 +20,3 @@ Le serveur web est dupliqué 2 fois, ils possèdent la même adresses IP mais le
 
 ### Conteneurs Postgres
 Pour que les conteneurs réussissent a se connecter à la base de données, il faut qu'elle ai un port et une adresse IP fixe. Ils sont donc décrits dans le docker-compose.yml. 
-
-
-# Portainer
-
-On a mis en place un container Portainer pour gérer, pull et déployer la partie web depuis le repository github. On utilise le gitOps proposé par portainer pour pull et déployer automatiquement le docker-compose.yml sans downtime.
