@@ -160,17 +160,9 @@ vtp password Bolt-123
 vtp mode server  
 
 vlan 10  
-name VLAN-LAN  
-vlan 20  
-name VLAN-SERVER  
+name VLAN-LAN    
 vlan 30  
-name VLAN-IT  
-vlan 40  
-name VLAN-P2P  
-vlan 50  
-name VLAN-DMZ  
-vlan 60  
-name VLAN-VPN  
+name VLAN-IT   
 vlan 110
 name LAN-bridge
 
