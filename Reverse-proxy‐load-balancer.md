@@ -12,7 +12,7 @@ upstream bolt {
 }
 
 server {
-    listen 443;
+    listen 443 ssl;
 
     location / {
         proxy_pass http://bolt;
