@@ -10,6 +10,10 @@ Le serveur web permet de se connecter soit avec un mot de passe et une adresse m
 
 Le site possède des formations qui permettent d'apprendre des tonnes de choses.
 
+# Schéma DB
+![prisma-erd](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/116266177/283e9d4d-c5e0-4e5f-9ae8-5881cc0059ef)
+
+
 # Configuration de la DB en lien avec le serveur web
 
 Le base de données est liées grâce à un docker-compose.yml décrit dans la section [Docker](https://github.com/BonheureAntoine/Reseaux-Entreprise/wiki/Docker).
@@ -32,8 +36,4 @@ On a implémenté :
 - OAuth avec google, github
 - Authentification à double facteur
 - rate-limiter
-
-
-# Schéma DB
-![prisma-erd](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/116266177/283e9d4d-c5e0-4e5f-9ae8-5881cc0059ef)
 
