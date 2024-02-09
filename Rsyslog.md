@@ -1,5 +1,5 @@
-# Ubuntu server
-## Install Rsyslog
+## Ubuntu server
+### Install Rsyslog
 
 Installation des dépendences Rsyslog:
 
@@ -64,7 +64,7 @@ Il faut restart le service rsyslog:
 `systemctl restart rsyslog`
 </details>
 
-## Configure Rsyslog Server
+### Configure Rsyslog Server
 
 Modifier le fichier de configuration: `nano /etc/rsyslog.conf`
 
@@ -127,7 +127,7 @@ tcp        0      0 0.0.0.0:514             0.0.0.0:*               LISTEN      
 udp        0      0 0.0.0.0:514             0.0.0.0:*                           1332/rsyslogd
 ```
 
-## Configure Rsyslog Client
+### Configure Rsyslog Client
 
 Modifier le fichier de configuration: `nano /etc/rsyslog.conf`
 
@@ -136,16 +136,16 @@ Il faut ajouter des lignes:
 !!!Attention!!! Ip dois être changer en fonction de l'ip du server log
 
 ```
-##Enable sending of logs over UDP add the following line:
+### Enable sending of logs over UDP add the following line:
 
 *.* @ip:514
 
 
-##Enable sending of logs over TCP add the following line:
+### Enable sending of logs over TCP add the following line:
 
 *.* @@ip:514
 
-##Set disk queue when rsyslog server will be down:
+### Set disk queue when rsyslog server will be down:
 
 $ActionQueueFileName queue
 $ActionQueueMaxDiskSpace 1g
@@ -158,7 +158,7 @@ Il faut restart le service rsyslog:
 
 `systemctl restart rsyslog`
 
-## View Client Log
+### View Client Log
 
 Pour voir les logs des différents servers dans le server de monitoring. Ils sont triés par dossiers qui s'appele par le Hostname de la machine. Dans ces dossiers il y a des fichiers de logs qui 'appele par nom de programme:
 
@@ -167,9 +167,9 @@ Montre le Hostname `ls /var/log`
 Montre les fichiers de logs `ls /var/log/%HOSTNAME%` 
 
 
-# Windows server
+## Windows server
 
-## Installer le Windows RSyslog Agent 
+### Installer le Windows RSyslog Agent 
 Le site internet: https://www.rsyslog.com/windows-agent/windows-agent-download/
 
 <details open>
@@ -180,7 +180,7 @@ Le site internet: https://www.rsyslog.com/windows-agent/windows-agent-download/
 
 Aller jusqu'à la fin de l'installation
 
-## La configuration
+### La configuration
 
 Ouvrir le programme. Dans l'arborescence aller dans `RulesSets > Default Ruleset > ForwardSyslog > Actions > Rsyslog` 
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/114523210/a45666d9-5465-457f-903b-73646f3d3a64)
