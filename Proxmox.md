@@ -10,9 +10,11 @@ Mise en place d'un trueNAS en NFS, il stocke les disques des VM et les ISOs
 
 1 VM PFsense
 
-1 VM Linux pour le Docker avec le Web et la DB
+1 VM Ubuntu pour le Docker avec le Web et la DB
 
-1 VM Linux pour un serveur Nginx pour le reverse proxy
+1 VM Ubuntu pour un serveur Nginx pour le reverse proxy
+
+1 VM Ubuntu pour le monitoring
 
 ## Mise en place d'un ubuntu basique
 
