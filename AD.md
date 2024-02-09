@@ -29,5 +29,15 @@ Justification : Si le groupe "Invités" doit être utilisé dans différents dom
 
 ## Sevice NTP
 
-Modification de la Default Domain Policy  
-Enable le "Windows NTP Client", "Windows NTP Server" et "Configure Windows NTP Client" 
+Création d'une nouvelle GPO nommée "NTP server" et ajout du domain controller dans le panneau "Security Filtering" de la console GPO car il détient le role de "PDC Emulator"
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/115146900/17c22af8-9646-4e63-9e57-ae11bc46d6a2)
+
+<details>
+<summary>Configuration du client NTP</summary>  
+
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/115146900/6afd2103-0749-4b9a-af8e-2987ab01c0ed)
+
+</details>  
+
+[Tutoriel NTP server suivi](https://learn.microsoft.com/en-us/services-hub/unified/health/remediation-steps-ad/configure-the-root-pdc-with-an-authoritative-time-source-and-avoid-widespread-time-skew)
