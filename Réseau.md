@@ -1,11 +1,13 @@
-# shéma d'infra
+# Réseau
+
+## shéma d'infra
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/93054207/3ccf4958-6ca8-4651-ba67-efc5b4f8147e)
 
 ![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/71373002/63742894-d818-4fa8-8493-4234793a691f)
 
 
 
-# Configs cisco (matériel physique)
+## Configs cisco (matériel physique)
 <details>
 <summary> R0: Le router étant connecté à internet propage la route par défault et possède du routage dynamique avec ospf.
 
