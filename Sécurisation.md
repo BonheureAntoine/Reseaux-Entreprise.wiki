@@ -149,12 +149,13 @@ Pour le VLAN_LAN & IT on a ouvert les ports pour pouvoir se connecter à l'AD. V
 
    Terminal Access Controller Access-Control System (TACACS) est un protocole d'authentification à distance utilisé pour communiquer avec un serveur d'authentification couramment utilisé dans les réseaux UNIX. TACACS permet à un serveur d'accès distant de communiquer avec un serveur d'authentification afin de déterminer si l'utilisateur a accès au réseau.
 
+
+Heureusement que nous avons télécharger le fichier XML le vendredi matin car peu après vers 10h15, le FW a craché et une règle nous empêchait d'accéder à l'interface graphique. Il nous était donc impossible de modifier les règles de filtrage. Nous avons du remettre le FW au paramètre d'usine et donc le réinitialiser...
+
 <details>
 <summary> 
 Vous trouverez ci-dessous la configuration sous format XML de notre firewall.
 </summary> 
-
-Heureusement que nous avons télécharger le fichier XML le vendredi matin car peu après vers 10h15, le FW a craché et une règle nous empêchait d'accéder à l'interface graphique. Il nous était donc impossible de modifier les règles de filtrage. Nous avons du remettre le FW au paramètre d'usine et donc le réinitialiser...
 
 ```
 <?xml version="1.0"?>
