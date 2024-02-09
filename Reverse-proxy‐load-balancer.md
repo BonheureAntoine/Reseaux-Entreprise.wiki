@@ -34,7 +34,8 @@ L'upstream "bolt" contiens l'ensemble des adresses contenant le site, sur lesque
 
 Il ne faut pas oublier de redemarrer le service nginx lors de chaque modification : "systemctl restart nginx"
 
-![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/93054207/87d49454-6763-4c32-8aa2-cb314dbb349c)
+![image](https://github.com/BonheureAntoine/Reseaux-Entreprise/assets/93054207/3b698425-04fe-44f2-a9b3-9837e8af1473)
+
 
 La sécurisation https sera faite grace à certbot, suivant [ce tutoriel](https://www.scaleway.com/en/docs/tutorials/nginx-reverse-proxy/)
 
